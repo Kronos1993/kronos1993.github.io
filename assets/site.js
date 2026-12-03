@@ -16,7 +16,12 @@
     if (title) document.title = title.content;
   }
 
-  var initial = readSaved() || ((navigator.language || "en").toLowerCase().indexOf("es") === 0 ? "es" : "en");
+  function readParam() {
+    var m = /[?&]lang=(en|es)\b/.exec(location.search);
+    return m ? m[1] : null;
+  }
+
+  var initial = readParam() || readSaved() || ((navigator.language || "en").toLowerCase().indexOf("es") === 0 ? "es" : "en");
   setLang(initial);
 
   document.addEventListener("click", function (e) {
