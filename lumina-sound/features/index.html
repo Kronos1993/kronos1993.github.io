@@ -42,6 +42,16 @@
     .feature .body { padding: 20px 24px 24px; }
     .feature .overline { color: var(--lumina-cyan); }
     .feature p { margin-top: 8px; }
+    .feature .art {
+      aspect-ratio: 1; display: grid; place-items: center;
+      background: radial-gradient(circle at 30% 25%, rgb(139 92 246 / .35), transparent 60%), radial-gradient(circle at 75% 80%, rgb(6 182 212 / .28), transparent 55%), var(--surface);
+      border-bottom: 1px solid var(--outline);
+    }
+    .feature .art .material-symbols-rounded {
+      font-size: 120px; background: linear-gradient(135deg, var(--lumina-violet), var(--lumina-cyan));
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .feature .more { margin-top: 16px; }
 
     .tour { display: block; position: relative; border-radius: var(--radius-l); overflow: hidden; border: 1px solid var(--outline); max-width: 960px; aspect-ratio: 16 / 9; background: var(--surface); }
     .tour img, .tour iframe { width: 100%; height: 100%; border: 0; object-fit: cover; }
@@ -171,6 +181,17 @@
             </div>
           </article>
           <article class="card feature reveal">
+            <div class="art" aria-hidden="true"><span class="material-symbols-rounded">dns</span></div>
+            <div class="body">
+              <span class="overline"><span data-lang="en">Play from server</span><span data-lang="es">Reproducir desde servidor</span></span>
+              <p><span data-lang="en">Play whole folders and playlists from a computer or NAS at home, with no cloud. Single song links are free; folders and playlists are Premium.</span><span data-lang="es">Reproduce carpetas y listas completas desde un ordenador o NAS de tu casa, sin nube. Los enlaces a una canción son gratis; carpetas y listas son Premium.</span></p>
+              <a class="btn btn-tonal btn-small more" href="../home-server/">
+                <span class="material-symbols-rounded" aria-hidden="true">menu_book</span>
+                <span data-lang="en">Read the guide</span><span data-lang="es">Leer la guía</span>
+              </a>
+            </div>
+          </article>
+          <article class="card feature reveal">
             <img data-lang="en" src="../../assets/lumina/stats-en.webp" alt="See what you really listen to" width="720" height="720" loading="lazy">
             <img data-lang="es" src="../../assets/lumina/stats-es.webp" alt="Descubre lo que de verdad escuchas" width="720" height="720" loading="lazy">
             <div class="body">
@@ -253,7 +274,7 @@
     </div>
   </footer>
 
-  <script src="../../assets/site.js?v=4"></script>
+  <script src="../../assets/site.js?v=5"></script>
   <script>
     (function () {
       var tour = document.getElementById("tour");
