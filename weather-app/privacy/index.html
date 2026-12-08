@@ -1,213 +1,208 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="canonical" href="https://kronos1993.github.io/weather-app/privacy/">
-    <title>Privacy Policy — Weather app</title>
-    <meta name="theme-color" content="#0a1018">
-    <link rel="icon" href="../../assets/logo.png" type="image/png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
-    <style>
-        :root {
-          color-scheme: dark;
-          --bg: #0a1018;
-          --card: #101923;
-          --card-high: #16212d;
-          --line: #1d2a38;
-          --outline: #2a3949;
-          --ink: #e2e7ef;
-          --body: #c9d1dc;
-          --muted: #a1acbb;
-          --accent: #2ee6cf;
-          --accent-2: #a197ff;
-          --accent-container: #0d4a42;
-          --on-accent-container: #a6f6e8;
-        }
-        * { box-sizing: border-box; }
-        body {
-          margin: 0;
-          background: var(--bg);
-          color: var(--ink);
-          font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-          line-height: 1.6;
-          -webkit-font-smoothing: antialiased;
-          overflow-x: hidden;
-        }
-        .topbar {
-          position: sticky; top: 0; z-index: 10;
-          background: rgb(10 16 24 / .8);
-          backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
-          border-bottom: 1px solid var(--line);
-        }
-        .topbar .inner { max-width: 760px; margin: 0 auto; padding: 0 16px; height: 64px; display: flex; align-items: center; }
-        .brand { display: flex; align-items: center; gap: 12px; color: var(--ink); font-weight: 600; font-size: 17px; text-decoration: none; }
-        .brand img { width: 32px; height: 32px; border-radius: 9px; }
-        .wrap {
-          max-width: 760px;
-          margin: 0 auto;
-          padding: 48px 16px 80px;
-        }
-        header {
-          position: relative;
-          padding-bottom: 28px;
-          margin-bottom: 32px;
-          border-bottom: 1px solid var(--line);
-        }
-        header h1 {
-          font-size: clamp(32px, 6vw, 44px);
-          font-weight: 700;
-          margin: 0 0 12px;
-          letter-spacing: -0.02em;
-          line-height: 1.15;
-          background: linear-gradient(100deg, var(--accent), var(--accent-2));
-          -webkit-background-clip: text; background-clip: text; color: transparent;
-        }
-        header p {
-          margin: 0;
-          color: var(--muted);
-          font-size: 16px;
-        }
-        header strong { color: var(--ink); }
-        .meta {
-          display: inline-block;
-          font-size: 12px;
-          font-weight: 600;
-          letter-spacing: .1em;
-          color: var(--on-accent-container);
-          background: var(--accent-container);
-          border-radius: 999px;
-          padding: 6px 14px;
-          margin-top: 16px;
-        }
-        section {
-          background: var(--card);
-          border: 1px solid var(--line);
-          border-radius: 24px;
-          padding: 24px;
-          margin-bottom: 16px;
-        }
-        @media (min-width: 640px) { section { padding: 28px 32px; } }
-        h2 {
-          font-size: 19px;
-          font-weight: 600;
-          letter-spacing: -0.01em;
-          margin: 0 0 12px;
-          color: var(--ink);
-        }
-        p { margin: 0 0 12px; color: var(--body); }
-        p:last-child { margin-bottom: 0; }
-        strong { color: var(--ink); font-weight: 600; }
-        ul { margin: 0 0 12px; padding-left: 20px; color: var(--body); }
-        li { margin-bottom: 8px; }
-        li::marker { color: var(--accent); }
-        a { color: var(--accent); text-decoration: none; }
-        a:hover { text-decoration: underline; }
-        .contact-box {
-          background: var(--card-high);
-          border: 1px solid var(--outline);
-          border-radius: 16px;
-          padding: 16px 20px;
-          font-size: 15px;
-          color: var(--body);
-          overflow-wrap: anywhere;
-        }
-        footer {
-          text-align: center;
-          margin-top: 40px;
-          color: var(--muted);
-          font-size: 12px;
-          font-weight: 500;
-          letter-spacing: .08em;
-        }
-        footer a { color: var(--muted); }
-        .highlight {
-          background: var(--accent-container);
-          border: 1px solid var(--outline);
-          border-radius: 16px;
-          padding: 16px 20px;
-          font-size: 15px;
-          color: var(--on-accent-container);
-        }
-        .highlight strong { color: var(--on-accent-container); }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="canonical" href="https://kronos1993.github.io/weather-app/privacy/">
+  <title>Privacy Policy — Weather app</title>
+  <meta name="theme-color" content="#0a1018">
+  <link rel="icon" href="../../assets/logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0..1,0&amp;display=block">
+  <link rel="stylesheet" href="../../assets/styles.css?v=5">
 </head>
-<body>
-<div class="topbar">
-    <div class="inner">
-        <a class="brand" href="../../">
-            <img src="../../assets/logo.png" alt="" width="32" height="32">
-            Kronos Tech
-        </a>
+<body class="accent-weather">
+  <a class="sr-only" href="#main"><span data-lang="en">Skip to content</span><span data-lang="es">Saltar al contenido</span></a>
+  <header class="site-header">
+    <div class="container bar">
+      <a class="brand" href="../../"><img src="../../assets/logo.png" alt="" width="32" height="32">Kronos Tech</a>
+      <nav class="site-nav" aria-label="Main">
+        <details class="nav-menu current">
+          <summary><span data-lang="en">Products</span><span data-lang="es">Productos</span><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></summary>
+          <div class="menu-panel products-panel">
+          <a class="product-link accent-lumina" href="../../lumina-sound/"><img src="../../assets/lumina-sound-icon.png" alt="" width="40" height="40"><span><b>Lumina Sound</b><small><span data-lang="en">Music player for your local library</span><span data-lang="es">Reproductor de música para tu biblioteca local</span></small></span></a>
+          <a class="product-link accent-weather" href="../../weather-app/"><img src="../../assets/weather-icon.png" alt="" width="40" height="40"><span><b>Weather app</b><small><span data-lang="en">Forecasts, rain radar and smart alerts</span><span data-lang="es">Pronósticos, radar de lluvia y alertas inteligentes</span></small></span></a>
+          <a class="product-link accent-dexpedia" href="../../dexpedia/"><img src="../../assets/dexpedia-icon.png" alt="" width="40" height="40"><span><b>Dexpedia</b><small><span data-lang="en">The complete Pokémon encyclopedia</span><span data-lang="es">La enciclopedia Pokémon completa</span></small></span></a>
+            <div class="panel-foot"><a href="../../#products"><span data-lang="en">All products</span><span data-lang="es">Todos los productos</span> →</a></div>
+          </div>
+        </details>
+        <a href="../../#services"><span data-lang="en">Services</span><span data-lang="es">Servicios</span></a>
+        <a href="../../#approach"><span data-lang="en">Approach</span><span data-lang="es">Enfoque</span></a>
+        <a href="../../#contact"><span data-lang="en">Contact</span><span data-lang="es">Contacto</span></a>
+      </nav>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-set-lang="es" aria-pressed="false">ES</button>
+      </div>
+      <button class="menu-btn" type="button" aria-controls="mobile-menu" aria-expanded="false">
+        <span class="material-symbols-rounded when-closed" aria-hidden="true">menu</span><span class="material-symbols-rounded when-open" aria-hidden="true">close</span><span class="sr-only"><span data-lang="en">Menu</span><span data-lang="es">Menú</span></span>
+      </button>
     </div>
-</div>
-<div class="wrap">
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <div class="container">
+        <span class="eyebrow"><span data-lang="en">Products</span><span data-lang="es">Productos</span></span>
+        <div class="mobile-products">
+          <a class="accent-lumina" href="../../lumina-sound/"><img src="../../assets/lumina-sound-icon.png" alt="" width="36" height="36">Lumina Sound</a>
+          <a class="accent-weather" href="../../weather-app/"><img src="../../assets/weather-icon.png" alt="" width="36" height="36">Weather app</a>
+          <a class="accent-dexpedia" href="../../dexpedia/"><img src="../../assets/dexpedia-icon.png" alt="" width="36" height="36">Dexpedia</a>
+        </div>
+        <div class="mobile-links">
+          <a href="../../#services"><span data-lang="en">Services</span><span data-lang="es">Servicios</span><span class="material-symbols-rounded" aria-hidden="true">chevron_right</span></a>
+          <a href="../../#approach"><span data-lang="en">Approach</span><span data-lang="es">Enfoque</span><span class="material-symbols-rounded" aria-hidden="true">chevron_right</span></a>
+          <a href="../../#contact"><span data-lang="en">Contact</span><span data-lang="es">Contacto</span><span class="material-symbols-rounded" aria-hidden="true">chevron_right</span></a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <div class="subbar accent-weather">
+    <div class="container bar">
+      <a class="subbar-name" href="../../weather-app/"><img src="../../assets/weather-icon.png" alt="" width="28" height="28">Weather app</a>
+      <nav class="tabs-nav" aria-label="Weather app">
+        <a href="../../weather-app/"><span data-lang="en">Overview</span><span data-lang="es">Resumen</span></a>
+        <a href="../../weather-app/privacy/" aria-current="page"><span data-lang="en">Privacy</span><span data-lang="es">Privacidad</span></a>
+      </nav>
+      <a class="btn btn-primary btn-sm cta" href="https://play.google.com/store/apps/details?id=com.kronos.multiplatform.weatherapp" target="_blank" rel="noopener"><span data-lang="en">Get it on Google Play</span><span data-lang="es">Disponible en Google Play</span></a>
+    </div>
+  </div>
+  <nav class="breadcrumb" aria-label="Breadcrumb"><div class="container"><ol>
+    <li><a href="../../">Kronos Tech</a></li><li><a href="../">Weather app</a></li><li aria-current="page"><span data-lang="en">Privacy policy</span><span data-lang="es">Política de privacidad</span></li>
+  </ol></div></nav>
 
-    <header>
+  <main id="main">
+    <div>
+    <header class="doc-head grid-bg">
+      <div class="container">
         <h1>Privacy Policy</h1>
         <p>This Privacy Policy applies to the mobile application <strong>Weather app</strong>, developed and published by <strong>CarebridgePro</strong>.</p>
-        <span class="meta">EFFECTIVE DATE · JUNE 20, 2026</span>
+        <span class="date-chip">EFFECTIVE DATE · JUNE 20, 2026</span>
+      </div>
     </header>
-
-    <section>
-        <h2>1. Who We Are</h2>
-        <p><strong>Weather app</strong> is developed by <strong>CarebridgePro</strong> ("we," "us," or "our"), based in the United States. This Privacy Policy explains what information the app collects, how it is used, and the choices available to you as a user.</p>
-    </section>
-
-    <section>
-        <h2>2. Information We Collect</h2>
-        <p><strong>Location data.</strong> With your permission, Weather app accesses your device's GPS location in order to display current conditions and forecasts for your area. Location data is used only to retrieve weather information and is not sold or shared with advertisers.</p>
-        <p><strong>Saved locations and searches.</strong> Locations you add or search for are stored locally on your device in a local database. This information is not transmitted to or stored on our servers.</p>
-        <p><strong>Notifications.</strong> If enabled, the app sends local weather-related notifications (such as daily forecasts or condition alerts) generated directly on your device.</p>
-        <p>Weather app does <strong>not</strong> collect device identifiers, does <strong>not</strong> use analytics or tracking SDKs, and does <strong>not</strong> display advertising or use advertising identifiers.</p>
-    </section>
-
-    <section>
-        <h2>3. Third-Party Services</h2>
-        <p>To provide weather data, the app sends your location coordinates to <strong>WeatherAPI</strong> (weatherapi.com), a third-party weather data provider, solely to retrieve current conditions and forecasts. This request is made directly from your device and is not logged or stored by us.</p>
-        <p>We encourage you to review <a href="https://www.weatherapi.com/privacy.aspx" target="_blank" rel="noopener">WeatherAPI's own Privacy Policy</a> to understand how they handle data sent to their service.</p>
-    </section>
-
-    <section>
-        <h2>4. Data Storage &amp; Security</h2>
-        <p>Saved locations and app preferences are stored locally on your device using a local database. Since this data does not leave your device under normal operation, you remain in control of it at all times. You can remove this data at any time by clearing the app's storage or uninstalling the app.</p>
-    </section>
-
-    <section>
-        <h2>5. Your Choices</h2>
-        <ul>
-            <li>You can grant or revoke location permission at any time from your device's system settings.</li>
-            <li>You can disable notifications at any time from your device's system settings.</li>
-            <li>You can delete locally stored data by clearing app storage or uninstalling the app.</li>
-        </ul>
-    </section>
-
-    <section>
-        <h2>6. Children's Privacy</h2>
-        <p>Weather app is not directed at children under the age of 13, and we do not knowingly collect personal information from children. If you believe a child has provided us with personal information, please contact us so we can address it.</p>
-    </section>
-
-    <section>
-        <h2>7. Changes to This Policy</h2>
-        <p>We may update this Privacy Policy from time to time to reflect changes in the app or applicable law. Material changes will be reflected by updating the effective date at the top of this page.</p>
-    </section>
-
-    <section>
-        <h2>8. Contact Us</h2>
-        <p>If you have any questions about this Privacy Policy or how your information is handled, you can reach us at:</p>
-        <div class="contact-box">
-            <strong>CarebridgePro</strong><br>
-            Email: <a href="mailto:kloud.inbox@gmail.com">kloud.inbox@gmail.com</a><br>
+    <div class="doc">
+      <div class="container">
+        <aside class="doc-aside">
+          <details class="toc" open>
+            <summary><span data-lang="en">On this page</span><span data-lang="es">En esta página</span></summary>
+            <ol>
+            <li><a href="#who-we-are">1. Who We Are</a></li>
+            <li><a href="#information-we-collect">2. Information We Collect</a></li>
+            <li><a href="#third-party-services">3. Third-Party Services</a></li>
+            <li><a href="#data-storage-security">4. Data Storage &amp; Security</a></li>
+            <li><a href="#your-choices">5. Your Choices</a></li>
+            <li><a href="#children-s-privacy">6. Children's Privacy</a></li>
+            <li><a href="#changes-to-this-policy">7. Changes to This Policy</a></li>
+            <li><a href="#contact-us">8. Contact Us</a></li>
+            </ol>
+          </details>
+        </aside>
+        <div class="prose">
+<section id="who-we-are">
+<h2>1. Who We Are</h2>
+<p><strong>Weather app</strong> is developed by <strong>CarebridgePro</strong> ("we," "us," or "our"), based in the United States. This Privacy Policy explains what information the app collects, how it is used, and the choices available to you as a user.</p>
+</section>
+<section id="information-we-collect">
+<h2>2. Information We Collect</h2>
+<p><strong>Location data.</strong> With your permission, Weather app accesses your device's GPS location in order to display current conditions and forecasts for your area. Location data is used only to retrieve weather information and is not sold or shared with advertisers.</p>
+<p><strong>Saved locations and searches.</strong> Locations you add or search for are stored locally on your device in a local database. This information is not transmitted to or stored on our servers.</p>
+<p><strong>Notifications.</strong> If enabled, the app sends local weather-related notifications (such as daily forecasts or condition alerts) generated directly on your device.</p>
+<p>Weather app does <strong>not</strong> collect device identifiers, does <strong>not</strong> use analytics or tracking SDKs, and does <strong>not</strong> display advertising or use advertising identifiers.</p>
+</section>
+<section id="third-party-services">
+<h2>3. Third-Party Services</h2>
+<p>To provide weather data, the app sends your location coordinates to <strong>WeatherAPI</strong> (weatherapi.com), a third-party weather data provider, solely to retrieve current conditions and forecasts. This request is made directly from your device and is not logged or stored by us.</p>
+<p>We encourage you to review <a href="https://www.weatherapi.com/privacy.aspx" rel="noopener" target="_blank">WeatherAPI's own Privacy Policy</a> to understand how they handle data sent to their service.</p>
+</section>
+<section id="data-storage-security">
+<h2>4. Data Storage &amp; Security</h2>
+<p>Saved locations and app preferences are stored locally on your device using a local database. Since this data does not leave your device under normal operation, you remain in control of it at all times. You can remove this data at any time by clearing the app's storage or uninstalling the app.</p>
+</section>
+<section id="your-choices">
+<h2>5. Your Choices</h2>
+<ul>
+<li>You can grant or revoke location permission at any time from your device's system settings.</li>
+<li>You can disable notifications at any time from your device's system settings.</li>
+<li>You can delete locally stored data by clearing app storage or uninstalling the app.</li>
+</ul>
+</section>
+<section id="children-s-privacy">
+<h2>6. Children's Privacy</h2>
+<p>Weather app is not directed at children under the age of 13, and we do not knowingly collect personal information from children. If you believe a child has provided us with personal information, please contact us so we can address it.</p>
+</section>
+<section id="changes-to-this-policy">
+<h2>7. Changes to This Policy</h2>
+<p>We may update this Privacy Policy from time to time to reflect changes in the app or applicable law. Material changes will be reflected by updating the effective date at the top of this page.</p>
+</section>
+<section id="contact-us">
+<h2>8. Contact Us</h2>
+<p>If you have any questions about this Privacy Policy or how your information is handled, you can reach us at:</p>
+<div class="card contact-box">
+<strong>CarebridgePro</strong><br/>
+            Email: <a href="mailto:kloud.inbox@gmail.com">kloud.inbox@gmail.com</a><br/>
             App: Weather app
         </div>
-    </section>
+</section>
+        </div>
+      </div>
+    </div>
+    </div>
+  </main>
 
-    <footer>
-        WEATHER APP · PRIVACY POLICY · CAREBRIDGEPRO
-    </footer>
-
-</div>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand" href="../../"><img src="../../assets/logo.png" alt="" width="32" height="32">Kronos Tech</a>
+          <p><span data-lang="en">Software development studio</span><span data-lang="es">Estudio de desarrollo de software</span></p>
+          <p>© <span data-year>2026</span> Kronos Tech</p>
+        </div>
+        <div class="footer-cols">
+        <div>
+          <h2><span data-lang="en">Products</span><span data-lang="es">Productos</span></h2>
+          <ul>
+            <li><a href="../../lumina-sound/">Lumina Sound</a></li>
+            <li><a href="../../weather-app/">Weather app</a></li>
+            <li><a href="../../dexpedia/">Dexpedia</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2><span data-lang="en">Help</span><span data-lang="es">Ayuda</span></h2>
+          <ul>
+            <li><a href="../../lumina-sound/home-server/"><span data-lang="en">Home server guide</span><span data-lang="es">Guía del servidor en casa</span></a></li>
+            <li><a href="../../lumina-sound/ai-assistant/"><span data-lang="en">AI assistant guide</span><span data-lang="es">Guía del asistente de IA</span></a></li>
+            <li><a href="mailto:kronostech.dev@gmail.com"><span data-lang="en">Contact</span><span data-lang="es">Contacto</span></a></li>
+          </ul>
+        </div>
+        <div>
+          <h2><span data-lang="en">Legal</span><span data-lang="es">Legal</span></h2>
+          <ul>
+            <li><a href="../../privacy/"><span data-lang="en">Privacy policy</span><span data-lang="es">Política de privacidad</span></a></li>
+            <li><a href="/lumina-sound-privacy/"><span data-lang="en">Lumina Sound privacy policy</span><span data-lang="es">Privacidad de Lumina Sound</span></a></li>
+            <li><a href="../../lumina-sound/terms/"><span data-lang="en">Lumina Sound terms</span><span data-lang="es">Términos de Lumina Sound</span></a></li>
+            <li><a href="../../weather-app/privacy/"><span data-lang="en">Weather app privacy policy</span><span data-lang="es">Privacidad de Weather app</span></a></li>
+            <li><a href="../../dexpedia/privacy/"><span data-lang="en">Dexpedia privacy policy</span><span data-lang="es">Privacidad de Dexpedia</span></a></li>
+          </ul>
+        </div>
+        <div>
+          <h2><span data-lang="en">Social</span><span data-lang="es">Redes sociales</span></h2>
+          <ul>
+            <li><a href="https://www.youtube.com/@kronostechdev" target="_blank" rel="noopener">YouTube</a></li>
+            <li><a href="https://www.instagram.com/kronostechdev/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.tiktok.com/@kronostechdev" target="_blank" rel="noopener">TikTok</a></li>
+          </ul>
+        </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <a class="mono" href="mailto:kronostech.dev@gmail.com">kronostech.dev@gmail.com</a>
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-set-lang="es" aria-pressed="false">ES</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <a class="to-top" href="#main"><span class="material-symbols-rounded" aria-hidden="true">arrow_upward</span><span class="sr-only"><span data-lang="en">Back to top</span><span data-lang="es">Volver arriba</span></span></a>
+  <script src="../../assets/site.js?v=6"></script>
 </body>
 </html>
