@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="canonical" href="https://kronos1993.github.io/lumina-sound/">
-  <title>Download Lumina Sound — Kronos Tech</title>
-  <meta name="title-en" content="Download Lumina Sound — Kronos Tech">
-  <meta name="title-es" content="Descargar Lumina Sound — Kronos Tech">
-  <meta name="description" content="Download Lumina Sound for macOS and Windows: a music and podcast player for your local library.">
+  <title>Lumina Sound — Kronos Tech</title>
+  <meta name="title-en" content="Lumina Sound — Kronos Tech">
+  <meta name="title-es" content="Lumina Sound — Kronos Tech">
+  <meta name="description" content="Lumina Sound is a music player for the music already on your device: library, live visualizer, equalizer with AutoEQ, smart mixes, search and listening stats. Download it for macOS and Windows.">
   <meta name="theme-color" content="#0a1018">
-  <meta property="og:title" content="Download Lumina Sound">
+  <meta property="og:title" content="Lumina Sound">
   <meta property="og:description" content="Music and podcast player for your local library — macOS and Windows.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://kronos1993.github.io/lumina-sound/">
@@ -17,191 +17,278 @@
   <link rel="icon" href="../assets/lumina-sound-icon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0&display=block">
-  <link rel="stylesheet" href="../assets/styles.css?v=4">
-  <style>
-    .downloads { display: grid; gap: 24px; }
-    @media (min-width: 860px) { .downloads { grid-template-columns: 1fr 1fr; } }
-    .download { background: var(--surface); border: 1px solid var(--outline-variant); border-radius: var(--radius-l); padding: 32px; }
-    .download h3 { display: flex; align-items: center; gap: 12px; font-size: 24px; }
-    .download h3 .material-symbols-rounded { font-size: 28px; color: var(--primary); }
-    .download .req { margin-top: 8px; color: var(--on-surface-variant); font-size: 15px; }
-    .download .product-actions { margin-top: 24px; }
-    .download ol { margin: 28px 0 0; padding-left: 20px; color: var(--on-surface-variant); }
-    .download li + li { margin-top: 8px; }
-    .download code { font-size: 13px; background: var(--surface-highest); padding: 2px 6px; border-radius: 6px; overflow-wrap: anywhere; }
-    .download .note { margin-top: 16px; font-size: 14px; color: var(--on-surface-variant); }
-    .premium { margin-top: 24px; }
-    .premium-card { margin-top: 32px; background: var(--surface); border: 1px solid var(--outline-variant); border-radius: var(--radius-l); padding: 32px; }
-    .premium-card h3 { display: flex; align-items: center; gap: 12px; font-size: 24px; }
-    .premium-card h3 .material-symbols-rounded { font-size: 28px; color: var(--primary); }
-    .premium-card .price { margin-top: 8px; font-size: 20px; font-weight: 600; }
-    .premium-card .price small { font-size: 15px; font-weight: 400; color: var(--on-surface-variant); }
-    .premium-card .benefits { display: grid; gap: 16px; margin-top: 24px; }
-    @media (min-width: 860px) { .premium-card .benefits { grid-template-columns: repeat(3, 1fr); } }
-    .premium-card .benefits h4 { font-size: 15px; color: var(--primary); }
-    .premium-card .benefits ul { margin: 6px 0 0; padding-left: 20px; color: var(--on-surface-variant); }
-    .premium-card .note { margin-top: 20px; font-size: 14px; color: var(--on-surface-variant); }
-  </style>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0..1,0&amp;display=block">
+  <link rel="stylesheet" href="../assets/styles.css?v=5">
 </head>
-<body>
-  <header class="topbar">
-    <div class="container">
-      <a class="brand" href="../" aria-label="Kronos Tech">
-        <img src="../assets/logo.png" alt="" width="36" height="36">
-        Kronos Tech
-      </a>
-      <nav class="nav" aria-label="Main">
-        <a href="../#lumina-sound">Lumina Sound</a>
-        <a href="features/"><span data-lang="en">Features</span><span data-lang="es">Funciones</span></a>
-        <a href="/lumina-sound-privacy/"><span data-lang="en">Privacy</span><span data-lang="es">Privacidad</span></a>
+<body class="accent-lumina">
+  <a class="sr-only" href="#main"><span data-lang="en">Skip to content</span><span data-lang="es">Saltar al contenido</span></a>
+  <header class="site-header">
+    <div class="container bar">
+      <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="32" height="32">Kronos Tech</a>
+      <nav class="site-nav" aria-label="Main">
+        <details class="nav-menu current">
+          <summary><span data-lang="en">Products</span><span data-lang="es">Productos</span><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></summary>
+          <div class="menu-panel products-panel">
+          <a class="product-link accent-lumina" href="../lumina-sound/"><img src="../assets/lumina-sound-icon.png" alt="" width="40" height="40"><span><b>Lumina Sound</b><small><span data-lang="en">Music player for your local library</span><span data-lang="es">Reproductor de música para tu biblioteca local</span></small></span></a>
+          <a class="product-link accent-weather" href="../weather-app/"><img src="../assets/weather-icon.png" alt="" width="40" height="40"><span><b>Weather app</b><small><span data-lang="en">Forecasts, rain radar and smart alerts</span><span data-lang="es">Pronósticos, radar de lluvia y alertas inteligentes</span></small></span></a>
+          <a class="product-link accent-dexpedia" href="../dexpedia/"><img src="../assets/dexpedia-icon.png" alt="" width="40" height="40"><span><b>Dexpedia</b><small><span data-lang="en">The complete Pokémon encyclopedia</span><span data-lang="es">La enciclopedia Pokémon completa</span></small></span></a>
+            <div class="panel-foot"><a href="../#products"><span data-lang="en">All products</span><span data-lang="es">Todos los productos</span> →</a></div>
+          </div>
+        </details>
+        <a href="../#services"><span data-lang="en">Services</span><span data-lang="es">Servicios</span></a>
+        <a href="../#approach"><span data-lang="en">Approach</span><span data-lang="es">Enfoque</span></a>
+        <a href="../#contact"><span data-lang="en">Contact</span><span data-lang="es">Contacto</span></a>
       </nav>
-      <div class="segmented lang-toggle" role="group" aria-label="Language">
+      <div class="lang" role="group" aria-label="Language">
         <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
         <button type="button" data-set-lang="es" aria-pressed="false">ES</button>
       </div>
+      <button class="menu-btn" type="button" aria-controls="mobile-menu" aria-expanded="false">
+        <span class="material-symbols-rounded when-closed" aria-hidden="true">menu</span><span class="material-symbols-rounded when-open" aria-hidden="true">close</span><span class="sr-only"><span data-lang="en">Menu</span><span data-lang="es">Menú</span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <div class="container">
+        <span class="eyebrow"><span data-lang="en">Products</span><span data-lang="es">Productos</span></span>
+        <div class="mobile-products">
+          <a class="accent-lumina" href="../lumina-sound/"><img src="../assets/lumina-sound-icon.png" alt="" width="36" height="36">Lumina Sound</a>
+          <a class="accent-weather" href="../weather-app/"><img src="../assets/weather-icon.png" alt="" width="36" height="36">Weather app</a>
+          <a class="accent-dexpedia" href="../dexpedia/"><img src="../assets/dexpedia-icon.png" alt="" width="36" height="36">Dexpedia</a>
+        </div>
+        <div class="mobile-links">
+          <a href="../#services"><span data-lang="en">Services</span><span data-lang="es">Servicios</span><span class="material-symbols-rounded" aria-hidden="true">chevron_right</span></a>
+          <a href="../#approach"><span data-lang="en">Approach</span><span data-lang="es">Enfoque</span><span class="material-symbols-rounded" aria-hidden="true">chevron_right</span></a>
+          <a href="../#contact"><span data-lang="en">Contact</span><span data-lang="es">Contacto</span><span class="material-symbols-rounded" aria-hidden="true">chevron_right</span></a>
+        </div>
+      </div>
     </div>
   </header>
+  <div class="subbar accent-lumina">
+    <div class="container bar">
+      <a class="subbar-name" href="../lumina-sound/"><img src="../assets/lumina-sound-icon.png" alt="" width="28" height="28">Lumina Sound</a>
+      <nav class="tabs-nav" aria-label="Lumina Sound">
+        <a href="../lumina-sound/" aria-current="page"><span data-lang="en">Overview</span><span data-lang="es">Resumen</span></a>
+        <a href="../lumina-sound/features/"><span data-lang="en">Features</span><span data-lang="es">Funciones</span></a>
+        <a href="../lumina-sound/#download"><span data-lang="en">Download</span><span data-lang="es">Descargar</span></a>
+        <details class="nav-menu">
+          <summary><span data-lang="en">Guides</span><span data-lang="es">Guías</span><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></summary>
+          <div class="menu-panel">
+            <a href="../lumina-sound/home-server/"><span data-lang="en">Play from your home server</span><span data-lang="es">Reproduce desde tu servidor</span></a>
+            <a href="../lumina-sound/ai-assistant/"><span data-lang="en">AI assistant</span><span data-lang="es">Asistente de IA</span></a>
+          </div>
+        </details>
+        <details class="nav-menu">
+          <summary><span data-lang="en">Legal</span><span data-lang="es">Legal</span><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></summary>
+          <div class="menu-panel">
+            <a href="/lumina-sound-privacy/"><span data-lang="en">Privacy policy</span><span data-lang="es">Política de privacidad</span></a>
+            <a href="../lumina-sound/terms/"><span data-lang="en">Terms of Service</span><span data-lang="es">Términos del Servicio</span></a>
+          </div>
+        </details>
+      </nav>
+      <a class="btn btn-primary btn-sm cta" href="../lumina-sound/#download"><span class="material-symbols-rounded" aria-hidden="true">download</span><span data-lang="en">Download</span><span data-lang="es">Descargar</span></a>
+    </div>
+  </div>
 
-  <main>
-    <section class="block">
+  <main id="main">
+    <section class="hero grid-bg">
       <div class="container">
-        <div class="section-head">
-          <span class="overline"><span data-lang="en">Desktop</span><span data-lang="es">Escritorio</span></span>
-          <h2><span data-lang="en">Download Lumina Sound</span><span data-lang="es">Descargar Lumina Sound</span></h2>
-          <p>
-            <span data-lang="en">The music and podcast player for the music you already own, now on macOS and Windows. Free to use, with an optional one-time Premium unlock.</span>
-            <span data-lang="es">El reproductor de música y podcasts para la música que ya tienes, ahora en macOS y Windows. Gratis, con un desbloqueo Premium opcional de pago único.</span>
-          </p>
+        <div class="hero-text">
+          <span class="eyebrow"><img src="../assets/lumina-sound-icon.png" alt="" width="40" height="40"><span data-lang="en">Music player</span><span data-lang="es">Reproductor de música</span></span>
+          <h1 class="display"><span data-lang="en">Your music. Your device. <span class="accent-text">Beautifully played.</span></span><span data-lang="es">Tu música. Tu dispositivo. <span class="accent-text">Sonando de lujo.</span></span></h1>
+          <p class="lead"><span data-lang="en">A music player for the music you already own. Your files stay on your device, and Lumina Sound makes them look and sound their best on Android, macOS and Windows.</span><span data-lang="es">Un reproductor para la música que ya tienes. Tus archivos se quedan en tu dispositivo, y Lumina Sound hace que se vean y suenen lo mejor posible en Android, macOS y Windows.</span></p>
+          <div class="tags"><span class="tag">Android <span class="st-beta"><span data-lang="en">Beta</span><span data-lang="es">Beta</span></span></span><span class="tag">iOS <span class="st-soon"><span data-lang="en">Coming soon</span><span data-lang="es">Próximamente</span></span></span><span class="tag">macOS <span class="st-ok"><span data-lang="en">Available</span><span data-lang="es">Disponible</span></span></span><span class="tag">Windows <span class="st-store">Microsoft Store</span></span></div>
+          <div class="btn-row stack-mobile">
+            <a class="btn btn-primary btn-lg" href="#download"><span class="material-symbols-rounded" aria-hidden="true">download</span><span data-lang="en">Download for desktop</span><span data-lang="es">Descargar para escritorio</span></a>
+            <a class="btn btn-lg" href="https://groups.google.com/g/lumina_testers" target="_blank" rel="noopener"><span class="material-symbols-rounded" aria-hidden="true">science</span><span data-lang="en">Join the Android beta</span><span data-lang="es">Únete a la beta de Android</span></a>
+          </div>
         </div>
+        <div class="shots shots-desktop" aria-hidden="true">
+          <div class="window"><img src="../assets/lumina/desktop-albums.webp" alt="" width="1400" height="875" fetchpriority="high"></div>
+          <div class="phone left"><img src="../assets/lumina/phone-now-playing.webp" alt="" width="520" height="1080"></div>
+        </div>
+      </div>
+    </section>
 
-        <div class="downloads">
-          <article class="download" id="macos">
-            <h3><span class="material-symbols-rounded" aria-hidden="true">laptop_mac</span>macOS</h3>
-            <p class="req"><span data-lang="en">Apple Silicon (M1 or newer)</span><span data-lang="es">Apple Silicon (M1 o posterior)</span></p>
-            <div class="product-actions">
-              <a class="btn btn-lumina" href="https://github.com/Kronos1993/lumina-sound-releases/releases/latest/download/Lumina-Sound-macOS-arm64.zip">
-                <span class="material-symbols-rounded" aria-hidden="true">download</span>
-                <span data-lang="en">Download for macOS</span><span data-lang="es">Descargar para macOS</span>
-              </a>
-            </div>
-            <ol>
+    <section class="section" id="highlights">
+      <div class="container">
+        <div class="section-head split">
+          <div>
+            <span class="eyebrow">01 // <span data-lang="en">Highlights</span><span data-lang="es">Destacados</span></span>
+            <h2 class="h2"><span data-lang="en">Everything your library deserves</span><span data-lang="es">Todo lo que tu biblioteca merece</span></h2>
+          </div>
+          <a class="link-arrow" href="features/"><span data-lang="en">See all features</span><span data-lang="es">Ver todas las funciones</span> →</a>
+        </div>
+        <div class="grid cols-3">
+          <div class="card tile"><span class="material-symbols-rounded" aria-hidden="true">library_music</span><span><span data-lang="en">Folders, artists, albums, playlists and smart mixes</span><span data-lang="es">Carpetas, artistas, álbumes, listas y mixes inteligentes</span></span></div>
+          <div class="card tile"><span class="material-symbols-rounded" aria-hidden="true">lyrics</span><span><span data-lang="en">Synced lyrics and karaoke mode</span><span data-lang="es">Letras sincronizadas y modo karaoke</span></span></div>
+          <div class="card tile"><span class="material-symbols-rounded" aria-hidden="true">equalizer</span><span><span data-lang="en">Equalizer with AutoEQ headphone profiles</span><span data-lang="es">Ecualizador con perfiles AutoEQ para auriculares</span></span></div>
+          <div class="card tile"><span class="material-symbols-rounded" aria-hidden="true">podcasts</span><span><span data-lang="en">Podcasts with offline downloads</span><span data-lang="es">Podcasts con descargas sin conexión</span></span></div>
+          <div class="card tile"><span class="material-symbols-rounded" aria-hidden="true">insights</span><span><span data-lang="en">Listening stats, Wrapped and scrobbling</span><span data-lang="es">Estadísticas, resumen anual y scrobbling</span></span></div>
+          <div class="card tile"><span class="material-symbols-rounded" aria-hidden="true">tune</span><span><span data-lang="en">Crossfade, ReplayGain, sleep timer and tag editor</span><span data-lang="es">Crossfade, ReplayGain, temporizador y editor de etiquetas</span></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-low" id="download">
+      <div class="container">
+        <div class="section-head split">
+          <div>
+            <span class="eyebrow">02 // <span data-lang="en">Download</span><span data-lang="es">Descargar</span></span>
+            <h2 class="h2"><span data-lang="en">Download Lumina Sound</span><span data-lang="es">Descargar Lumina Sound</span></h2>
+            <p class="lead"><span data-lang="en">The music and podcast player for the music you already own, now on macOS and Windows. Free to use, with an optional one-time Premium unlock.</span><span data-lang="es">El reproductor de música y podcasts para la música que ya tienes, ahora en macOS y Windows. Gratis, con un desbloqueo Premium opcional de pago único.</span></p>
+          </div>
+          <a class="link-arrow" href="https://github.com/Kronos1993/lumina-sound-releases/releases" target="_blank" rel="noopener"><span data-lang="en">All versions</span><span data-lang="es">Todas las versiones</span> →</a>
+        </div>
+        <div class="platform-list four">
+          <article class="card platform">
+            <div class="platform-head"><h3>Android</h3><span class="tag"><span class="st-beta"><span data-lang="en">Beta</span><span data-lang="es">Beta</span></span></span></div>
+            <a class="btn btn-primary" href="https://groups.google.com/g/lumina_testers" target="_blank" rel="noopener"><span class="material-symbols-rounded" aria-hidden="true">science</span><span data-lang="en">Join the Android beta</span><span data-lang="es">Únete a la beta de Android</span></a>
+          </article>
+          <article class="card platform">
+            <div class="platform-head"><h3>iOS</h3><span class="tag"><span class="st-soon"><span data-lang="en">Coming soon</span><span data-lang="es">Próximamente</span></span></span></div>
+          </article>
+          <article class="card platform order-first-mobile" id="macos">
+            <div class="platform-head"><h3>macOS</h3><span class="tag"><span class="st-ok"><span data-lang="en">Available</span><span data-lang="es">Disponible</span></span></span></div>
+            <p class="small"><span data-lang="en">Apple Silicon (M1 or newer)</span><span data-lang="es">Apple Silicon (M1 o posterior)</span></p>
+            <a class="btn btn-primary" href="https://github.com/Kronos1993/lumina-sound-releases/releases/latest/download/Lumina-Sound-macOS-arm64.zip"><span class="material-symbols-rounded" aria-hidden="true">download</span><span data-lang="en">Download for macOS</span><span data-lang="es">Descargar para macOS</span></a>
+            <ol class="steps-small">
               <li><span data-lang="en">Unzip the file and drag <strong>Lumina Sound</strong> into <strong>Applications</strong>.</span><span data-lang="es">Descomprime el archivo y arrastra <strong>Lumina Sound</strong> a <strong>Aplicaciones</strong>.</span></li>
               <li><span data-lang="en">Open it. macOS will say it can't verify the developer — the app isn't notarized by Apple.</span><span data-lang="es">Ábrela. macOS dirá que no puede verificar al desarrollador: la app no está notarizada por Apple.</span></li>
               <li><span data-lang="en">Go to <strong>System Settings → Privacy &amp; Security</strong>, scroll down and click <strong>Open Anyway</strong>.</span><span data-lang="es">Ve a <strong>Ajustes del Sistema → Privacidad y seguridad</strong>, baja y pulsa <strong>Abrir igualmente</strong>.</span></li>
             </ol>
-            <p class="note">
-              <span data-lang="en">No "Open Anyway" button? Run this once in Terminal:</span>
-              <span data-lang="es">¿No aparece "Abrir igualmente"? Ejecuta esto una vez en Terminal:</span>
-              <br><code>xattr -dr com.apple.quarantine "/Applications/Lumina Sound.app"</code>
-            </p>
+            <details class="disclosure">
+              <summary><span data-lang="en">No "Open Anyway" button? Run this once in Terminal:</span><span data-lang="es">¿No aparece "Abrir igualmente"? Ejecuta esto una vez en Terminal:</span></summary>
+              <div>
+                <code>xattr -dr com.apple.quarantine "/Applications/Lumina Sound.app"</code>
+                <button class="btn btn-sm" type="button" data-copy='xattr -dr com.apple.quarantine "/Applications/Lumina Sound.app"'><span class="material-symbols-rounded" aria-hidden="true">content_copy</span><span data-lang="en">Copy</span><span data-lang="es">Copiar</span></button>
+              </div>
+            </details>
           </article>
-
-          <article class="download" id="windows">
-            <h3><span class="material-symbols-rounded" aria-hidden="true">desktop_windows</span>Windows</h3>
-            <p class="req"><span data-lang="en">Windows 10 (1809) or newer, 64-bit</span><span data-lang="es">Windows 10 (1809) o posterior, 64 bits</span></p>
-            <div class="product-actions">
-              <a class="btn btn-lumina" href="https://github.com/Kronos1993/lumina-sound-releases/releases/latest/download/Lumina-Sound-Windows-x64.msi">
-                <span class="material-symbols-rounded" aria-hidden="true">download</span>
-                <span data-lang="en">Download for Windows</span><span data-lang="es">Descargar para Windows</span>
-              </a>
-              <a class="btn btn-outlined" href="https://apps.microsoft.com/store/detail/9NFCFKT1JL7F?cid=DevShareMCLPCS" target="_blank" rel="noopener">
-                <span class="material-symbols-rounded" aria-hidden="true">storefront</span>
-                <span data-lang="en">Get it from Microsoft Store</span><span data-lang="es">Obtener en Microsoft Store</span>
-              </a>
-            </div>
-            <ol>
+          <article class="card platform order-first-mobile" id="windows">
+            <div class="platform-head"><h3>Windows</h3><span class="tag"><span class="st-store">Microsoft Store</span></span></div>
+            <p class="small"><span data-lang="en">Windows 10 (1809) or newer, 64-bit</span><span data-lang="es">Windows 10 (1809) o posterior, 64 bits</span></p>
+            <a class="btn btn-primary" href="https://apps.microsoft.com/store/detail/9NFCFKT1JL7F?cid=DevShareMCLPCS" target="_blank" rel="noopener"><span class="material-symbols-rounded" aria-hidden="true">storefront</span><span data-lang="en">Get it from Microsoft Store</span><span data-lang="es">Obtener en Microsoft Store</span></a>
+            <a class="btn" href="https://github.com/Kronos1993/lumina-sound-releases/releases/latest/download/Lumina-Sound-Windows-x64.msi"><span class="material-symbols-rounded" aria-hidden="true">download</span><span data-lang="en">Download for Windows</span><span data-lang="es">Descargar para Windows</span></a>
+            <ol class="steps-small">
               <li><span data-lang="en">Run the downloaded <code>.msi</code>.</span><span data-lang="es">Ejecuta el <code>.msi</code> descargado.</span></li>
               <li><span data-lang="en">If SmartScreen shows "Windows protected your PC", click <strong>More info → Run anyway</strong>. The installer isn't code-signed yet. The Microsoft Store version installs without this warning.</span><span data-lang="es">Si SmartScreen muestra "Windows protegió su PC", pulsa <strong>Más información → Ejecutar de todas formas</strong>. El instalador aún no está firmado. La versión de Microsoft Store se instala sin este aviso.</span></li>
               <li><span data-lang="en">Lumina Sound installs for your user only — no administrator password needed.</span><span data-lang="es">Lumina Sound se instala solo para tu usuario: no hace falta contraseña de administrador.</span></li>
             </ol>
           </article>
         </div>
+      </div>
+    </section>
 
-        <article class="premium-card" id="premium">
-          <h3><span class="material-symbols-rounded" aria-hidden="true">workspace_premium</span>Premium</h3>
-          <p class="price">US$9.99 <small><span data-lang="en">one-time payment · lifetime license for the desktop app (macOS and Windows) · no subscription</span><span data-lang="es">pago único · licencia de por vida para la app de escritorio (macOS y Windows) · sin suscripción</span></small></p>
-          <div class="benefits">
+    <section class="section" id="premium">
+      <div class="container">
+        <article class="card premium card-top-accent">
+          <div class="premium-head">
             <div>
-              <h4><span data-lang="en">Sound</span><span data-lang="es">Sonido</span></h4>
-              <ul>
-                <li><span data-lang="en">Equalizer &amp; AutoEQ</span><span data-lang="es">Ecualizador y AutoEQ</span></li>
-                <li><span data-lang="en">Volume normalization</span><span data-lang="es">Normalización de volumen</span></li>
-                <li><span data-lang="en">Crossfade</span><span data-lang="es">Fundido entre canciones</span></li>
-              </ul>
+              <span class="eyebrow">03 // Premium</span>
+              <h2 class="h2">Premium <span class="price">US$9.99</span></h2>
+              <p class="muted"><span data-lang="en">one-time payment · lifetime license for the desktop app (macOS and Windows) · no subscription</span><span data-lang="es">pago único · licencia de por vida para la app de escritorio (macOS y Windows) · sin suscripción</span></p>
             </div>
-            <div>
-              <h4><span data-lang="en">Lyrics</span><span data-lang="es">Letras</span></h4>
-              <ul>
-                <li><span data-lang="en">Synced lyrics</span><span data-lang="es">Letras sincronizadas</span></li>
-                <li><span data-lang="en">Karaoke mode</span><span data-lang="es">Modo karaoke</span></li>
-                <li><span data-lang="en">Lyrics in media controls</span><span data-lang="es">Letras en los controles multimedia</span></li>
-              </ul>
-            </div>
-            <div>
-              <h4><span data-lang="en">Library</span><span data-lang="es">Biblioteca</span></h4>
-              <ul>
-                <li><span data-lang="en">Unlimited playlists</span><span data-lang="es">Listas ilimitadas</span></li>
-                <li><span data-lang="en">Smart mixes</span><span data-lang="es">Mixes inteligentes</span></li>
-                <li><span data-lang="en">Tag editor</span><span data-lang="es">Editor de etiquetas</span></li>
-                <li><span data-lang="en">Song radio</span><span data-lang="es">Radio de canción</span></li>
-                <li><span data-lang="en">Play from your server</span><span data-lang="es">Reproduce desde tu servidor</span></li>
-              </ul>
-            </div>
-            <div>
-              <h4>Podcasts</h4>
-              <ul>
-                <li><span data-lang="en">Podcast downloads</span><span data-lang="es">Descargas de podcasts</span></li>
-                <li><span data-lang="en">Skip silence</span><span data-lang="es">Saltar silencios</span></li>
-              </ul>
-            </div>
-            <div>
-              <h4><span data-lang="en">Look &amp; feel</span><span data-lang="es">Apariencia</span></h4>
-              <ul>
-                <li><span data-lang="en">Color themes</span><span data-lang="es">Temas de color</span></li>
-                <li><span data-lang="en">Visualizer styles</span><span data-lang="es">Estilos de visualizador</span></li>
-              </ul>
-            </div>
-            <div>
-              <h4><span data-lang="en">And more</span><span data-lang="es">Y además</span></h4>
-              <ul>
-                <li><span data-lang="en">Your Wrapped</span><span data-lang="es">Tu Wrapped</span></li>
-              </ul>
-            </div>
+            <a class="btn btn-primary btn-lg" href="https://checkout.dodopayments.com/buy/pdt_0Ns6y9pn06Klt3h859Pjq?quantity=1&amp;redirect_url=https%3A%2F%2Fkronos1993.github.io%2Flumina-sound%2Fthanks%2F" target="_blank" rel="noopener"><span class="material-symbols-rounded" aria-hidden="true">workspace_premium</span><span data-lang="en">Buy Premium (desktop) · US$9.99</span><span data-lang="es">Comprar Premium (escritorio) · US$9,99</span></a>
           </div>
-          <p class="note">
-            <span data-lang="en">After paying you receive a license key on screen and by email; paste it into the app under Premium. Full refund within 14 days of purchase, no questions asked — see the <a href="terms/">Terms of Service</a>. Published by Kronos Tech. On Android and iOS, Premium is bought in the app through Google Play or the App Store.</span>
-            <span data-lang="es">Al pagar recibes una clave de licencia en pantalla y por correo; pégala en la app, en Premium. Reembolso completo dentro de los 14 días posteriores a la compra, sin preguntas: consulta los <a href="terms/">Términos del Servicio</a>. Publicado por Kronos Tech. En Android e iOS, Premium se compra dentro de la app a través de Google Play o App Store.</span>
-          </p>
+          <div class="premium-benefits">
+            <div><h3><span data-lang="en">Sound</span><span data-lang="es">Sonido</span></h3><ul><li><span data-lang="en">Equalizer &amp; AutoEQ</span><span data-lang="es">Ecualizador y AutoEQ</span></li><li><span data-lang="en">Volume normalization</span><span data-lang="es">Normalización de volumen</span></li><li><span data-lang="en">Crossfade</span><span data-lang="es">Fundido entre canciones</span></li></ul></div>
+            <div><h3><span data-lang="en">Lyrics</span><span data-lang="es">Letras</span></h3><ul><li><span data-lang="en">Synced lyrics</span><span data-lang="es">Letras sincronizadas</span></li><li><span data-lang="en">Karaoke mode</span><span data-lang="es">Modo karaoke</span></li><li><span data-lang="en">Lyrics in media controls</span><span data-lang="es">Letras en los controles multimedia</span></li></ul></div>
+            <div><h3><span data-lang="en">Library</span><span data-lang="es">Biblioteca</span></h3><ul><li><span data-lang="en">Unlimited playlists</span><span data-lang="es">Listas ilimitadas</span></li><li><span data-lang="en">Smart mixes</span><span data-lang="es">Mixes inteligentes</span></li><li><span data-lang="en">Tag editor</span><span data-lang="es">Editor de etiquetas</span></li><li><span data-lang="en">Song radio</span><span data-lang="es">Radio de canción</span></li><li><span data-lang="en">Play from your server</span><span data-lang="es">Reproduce desde tu servidor</span></li></ul></div>
+            <div><h3>Podcasts</h3><ul><li><span data-lang="en">Podcast downloads</span><span data-lang="es">Descargas de podcasts</span></li><li><span data-lang="en">Skip silence</span><span data-lang="es">Saltar silencios</span></li></ul></div>
+            <div><h3><span data-lang="en">Look &amp; feel</span><span data-lang="es">Apariencia</span></h3><ul><li><span data-lang="en">Color themes</span><span data-lang="es">Temas de color</span></li><li><span data-lang="en">Visualizer styles</span><span data-lang="es">Estilos de visualizador</span></li></ul></div>
+            <div><h3><span data-lang="en">And more</span><span data-lang="es">Y además</span></h3><ul><li><span data-lang="en">Your Wrapped</span><span data-lang="es">Tu Wrapped</span></li></ul></div>
+          </div>
+          <p class="small"><span data-lang="en">After paying you receive a license key on screen and by email; paste it into the app under Premium. Full refund within 14 days of purchase, no questions asked — see the <a href="terms/">Terms of Service</a>. Published by Kronos Tech. On Android and iOS, Premium is bought in the app through Google Play or the App Store.</span><span data-lang="es">Al pagar recibes una clave de licencia en pantalla y por correo; pégala en la app, en Premium. Reembolso completo dentro de los 14 días posteriores a la compra, sin preguntas: consulta los <a href="terms/">Términos del Servicio</a>. Publicado por Kronos Tech. En Android e iOS, Premium se compra dentro de la app a través de Google Play o App Store.</span></p>
         </article>
+      </div>
+    </section>
 
-        <div class="product-actions premium">
-          <a class="btn btn-outlined" href="https://checkout.dodopayments.com/buy/pdt_0Ns6y9pn06Klt3h859Pjq?quantity=1&amp;redirect_url=https%3A%2F%2Fkronos1993.github.io%2Flumina-sound%2Fthanks%2F" target="_blank" rel="noopener">
-            <span class="material-symbols-rounded" aria-hidden="true">workspace_premium</span>
-            <span data-lang="en">Buy Premium (desktop) · US$9.99</span><span data-lang="es">Comprar Premium (escritorio) · US$9,99</span>
-          </a>
-          <a class="btn btn-outlined" href="https://github.com/Kronos1993/lumina-sound-releases/releases" target="_blank" rel="noopener">
-            <span class="material-symbols-rounded" aria-hidden="true">history</span>
-            <span data-lang="en">All versions</span><span data-lang="es">Todas las versiones</span>
-          </a>
+    <section class="section" id="guides">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">04 // <span data-lang="en">Guides</span><span data-lang="es">Guías</span></span>
+          <h2 class="h2"><span data-lang="en">Guides</span><span data-lang="es">Guías</span></h2>
+        </div>
+        <div class="grid cols-2">
+          <article class="card feature-card">
+            <div class="body">
+              <h3><span data-lang="en">Play from your home server</span><span data-lang="es">Reproduce desde tu servidor</span></h3>
+              <p class="small"><span data-lang="en">Play whole folders and playlists from a computer or NAS at home, with no cloud. Single song links are free; folders and playlists are Premium.</span><span data-lang="es">Reproduce carpetas y listas completas desde un ordenador o NAS de tu casa, sin nube. Los enlaces a una canción son gratis; carpetas y listas son Premium.</span></p>
+              <a class="btn btn-sm" href="home-server/"><span class="material-symbols-rounded" aria-hidden="true">menu_book</span><span data-lang="en">Read the guide</span><span data-lang="es">Leer la guía</span></a>
+            </div>
+          </article>
+          <article class="card feature-card">
+            <div class="body">
+              <h3><span data-lang="en">AI assistant</span><span data-lang="es">Asistente de IA</span></h3>
+              <p class="small"><span data-lang="en">Describe the moment and get a Mix from your own library, using an AI server you run at home. Nothing goes to our servers. Premium.</span><span data-lang="es">Describe el momento y obtén un Mix de tu propia biblioteca, con un servidor de IA que tienes en casa. Nada va a nuestros servidores. Premium.</span></p>
+              <a class="btn btn-sm" href="ai-assistant/"><span class="material-symbols-rounded" aria-hidden="true">menu_book</span><span data-lang="en">Set it up</span><span data-lang="es">Cómo configurarlo</span></a>
+            </div>
+          </article>
         </div>
       </div>
     </section>
+    <div class="link-row-wrap"><div class="container link-row">
+      <a href="/lumina-sound-privacy/"><span data-lang="en">Privacy policy</span><span data-lang="es">Política de privacidad</span></a>
+      <a href="terms/"><span data-lang="en">Terms of Service</span><span data-lang="es">Términos del Servicio</span></a>
+    </div></div>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <div class="container">
-      <span>© <span data-year>2026</span> Kronos Tech</span>
-      <nav aria-label="Footer">
-        <a href="../#lumina-sound">Lumina Sound</a>
-        <a href="/lumina-sound-privacy/"><span data-lang="en">Lumina Sound privacy policy</span><span data-lang="es">Privacidad de Lumina Sound</span></a>
-        <a href="/lumina-sound/terms/"><span data-lang="en">Terms of Service</span><span data-lang="es">Términos del Servicio</span></a>
-        <a href="mailto:kronostech.dev@gmail.com"><span data-lang="en">Contact</span><span data-lang="es">Contacto</span></a>
-      </nav>
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="32" height="32">Kronos Tech</a>
+          <p><span data-lang="en">Software development studio</span><span data-lang="es">Estudio de desarrollo de software</span></p>
+          <p>© <span data-year>2026</span> Kronos Tech</p>
+        </div>
+        <div class="footer-cols">
+        <div>
+          <h2><span data-lang="en">Products</span><span data-lang="es">Productos</span></h2>
+          <ul>
+            <li><a href="../lumina-sound/">Lumina Sound</a></li>
+            <li><a href="../weather-app/">Weather app</a></li>
+            <li><a href="../dexpedia/">Dexpedia</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2><span data-lang="en">Help</span><span data-lang="es">Ayuda</span></h2>
+          <ul>
+            <li><a href="../lumina-sound/home-server/"><span data-lang="en">Home server guide</span><span data-lang="es">Guía del servidor en casa</span></a></li>
+            <li><a href="../lumina-sound/ai-assistant/"><span data-lang="en">AI assistant guide</span><span data-lang="es">Guía del asistente de IA</span></a></li>
+            <li><a href="mailto:kronostech.dev@gmail.com"><span data-lang="en">Contact</span><span data-lang="es">Contacto</span></a></li>
+          </ul>
+        </div>
+        <div>
+          <h2><span data-lang="en">Legal</span><span data-lang="es">Legal</span></h2>
+          <ul>
+            <li><a href="../privacy/"><span data-lang="en">Privacy policy</span><span data-lang="es">Política de privacidad</span></a></li>
+            <li><a href="/lumina-sound-privacy/"><span data-lang="en">Lumina Sound privacy policy</span><span data-lang="es">Privacidad de Lumina Sound</span></a></li>
+            <li><a href="../lumina-sound/terms/"><span data-lang="en">Lumina Sound terms</span><span data-lang="es">Términos de Lumina Sound</span></a></li>
+            <li><a href="../weather-app/privacy/"><span data-lang="en">Weather app privacy policy</span><span data-lang="es">Privacidad de Weather app</span></a></li>
+            <li><a href="../dexpedia/privacy/"><span data-lang="en">Dexpedia privacy policy</span><span data-lang="es">Privacidad de Dexpedia</span></a></li>
+          </ul>
+        </div>
+        <div>
+          <h2><span data-lang="en">Social</span><span data-lang="es">Redes sociales</span></h2>
+          <ul>
+            <li><a href="https://www.youtube.com/@kronostechdev" target="_blank" rel="noopener">YouTube</a></li>
+            <li><a href="https://www.instagram.com/kronostechdev/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.tiktok.com/@kronostechdev" target="_blank" rel="noopener">TikTok</a></li>
+          </ul>
+        </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <a class="mono" href="mailto:kronostech.dev@gmail.com">kronostech.dev@gmail.com</a>
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-set-lang="es" aria-pressed="false">ES</button>
+        </div>
+      </div>
     </div>
   </footer>
-
-  <script src="../assets/site.js?v=5"></script>
+  <div class="snackbar" role="status" aria-live="polite"><span data-lang="en">Copied</span><span data-lang="es">Copiado</span></div>
+  <script src="../assets/site.js?v=6"></script>
 </body>
 </html>

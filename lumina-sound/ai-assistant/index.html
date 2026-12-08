@@ -17,172 +17,209 @@
   <link rel="icon" href="../../assets/lumina-sound-icon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0&display=block">
-  <link rel="stylesheet" href="../../assets/styles.css?v=4">
-  <style>
-    .guide { max-width: 820px; }
-    .guide section { background: var(--surface); border: 1px solid var(--outline-variant); border-radius: var(--radius-l); padding: 28px; margin-top: 24px; }
-    .guide h3 { display: flex; align-items: center; gap: 12px; font-size: 22px; margin: 0; }
-    .guide h3 .material-symbols-rounded { font-size: 26px; color: var(--primary); }
-    .guide h4 { margin: 24px 0 0; font-size: 17px; }
-    .guide p, .guide li { color: var(--on-surface-variant); }
-    .guide p { margin: 12px 0 0; }
-    .guide ol, .guide ul { margin: 12px 0 0; padding-left: 22px; }
-    .guide li + li { margin-top: 8px; }
-    .guide strong { color: var(--on-surface); }
-    .guide code { font-size: 13px; background: var(--surface-highest); padding: 2px 6px; border-radius: 6px; overflow-wrap: anywhere; }
-    .guide pre { margin: 12px 0 0; background: var(--surface-highest); padding: 14px 16px; border-radius: 12px; overflow-x: auto; font-size: 13px; line-height: 1.6; }
-    .guide pre code { background: none; padding: 0; }
-    .guide .note { margin-top: 16px; padding: 12px 16px; border-radius: 12px; background: var(--surface-highest); font-size: 15px; }
-    .table-wrap { margin-top: 16px; overflow-x: auto; }
-    .guide table { width: 100%; border-collapse: collapse; font-size: 15px; }
-    .guide th, .guide td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--outline-variant); color: var(--on-surface-variant); }
-    .guide th { color: var(--on-surface); font-weight: 600; }
-    .guide td code { white-space: nowrap; }
-    .toc { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 8px; }
-  </style>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0..1,0&amp;display=block">
+  <link rel="stylesheet" href="../../assets/styles.css?v=5">
 </head>
-<body>
-  <header class="topbar">
-    <div class="container">
-      <a class="brand" href="../../" aria-label="Kronos Tech">
-        <img src="../../assets/logo.png" alt="" width="36" height="36">
-        Kronos Tech
-      </a>
-      <nav class="nav" aria-label="Main">
-        <a href="../../#lumina-sound">Lumina Sound</a>
-        <a href="../"><span data-lang="en">Download</span><span data-lang="es">Descargar</span></a>
+<body class="accent-lumina">
+  <a class="sr-only" href="#main"><span data-lang="en">Skip to content</span><span data-lang="es">Saltar al contenido</span></a>
+  <header class="site-header">
+    <div class="container bar">
+      <a class="brand" href="../../"><img src="../../assets/logo.png" alt="" width="32" height="32">Kronos Tech</a>
+      <nav class="site-nav" aria-label="Main">
+        <details class="nav-menu current">
+          <summary><span data-lang="en">Products</span><span data-lang="es">Productos</span><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></summary>
+          <div class="menu-panel products-panel">
+          <a class="product-link accent-lumina" href="../../lumina-sound/"><img src="../../assets/lumina-sound-icon.png" alt="" width="40" height="40"><span><b>Lumina Sound</b><small><span data-lang="en">Music player for your local library</span><span data-lang="es">Reproductor de música para tu biblioteca local</span></small></span></a>
+          <a class="product-link accent-weather" href="../../weather-app/"><img src="../../assets/weather-icon.png" alt="" width="40" height="40"><span><b>Weather app</b><small><span data-lang="en">Forecasts, rain radar and smart alerts</span><span data-lang="es">Pronósticos, radar de lluvia y alertas inteligentes</span></small></span></a>
+          <a class="product-link accent-dexpedia" href="../../dexpedia/"><img src="../../assets/dexpedia-icon.png" alt="" width="40" height="40"><span><b>Dexpedia</b><small><span data-lang="en">The complete Pokémon encyclopedia</span><span data-lang="es">La enciclopedia Pokémon completa</span></small></span></a>
+            <div class="panel-foot"><a href="../../#products"><span data-lang="en">All products</span><span data-lang="es">Todos los productos</span> →</a></div>
+          </div>
+        </details>
+        <a href="../../#services"><span data-lang="en">Services</span><span data-lang="es">Servicios</span></a>
+        <a href="../../#approach"><span data-lang="en">Approach</span><span data-lang="es">Enfoque</span></a>
+        <a href="../../#contact"><span data-lang="en">Contact</span><span data-lang="es">Contacto</span></a>
       </nav>
-      <div class="segmented lang-toggle" role="group" aria-label="Language">
+      <div class="lang" role="group" aria-label="Language">
         <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
         <button type="button" data-set-lang="es" aria-pressed="false">ES</button>
       </div>
+      <button class="menu-btn" type="button" aria-controls="mobile-menu" aria-expanded="false">
+        <span class="material-symbols-rounded when-closed" aria-hidden="true">menu</span><span class="material-symbols-rounded when-open" aria-hidden="true">close</span><span class="sr-only"><span data-lang="en">Menu</span><span data-lang="es">Menú</span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <div class="container">
+        <span class="eyebrow"><span data-lang="en">Products</span><span data-lang="es">Productos</span></span>
+        <div class="mobile-products">
+          <a class="accent-lumina" href="../../lumina-sound/"><img src="../../assets/lumina-sound-icon.png" alt="" width="36" height="36">Lumina Sound</a>
+          <a class="accent-weather" href="../../weather-app/"><img src="../../assets/weather-icon.png" alt="" width="36" height="36">Weather app</a>
+          <a class="accent-dexpedia" href="../../dexpedia/"><img src="../../assets/dexpedia-icon.png" alt="" width="36" height="36">Dexpedia</a>
+        </div>
+        <div class="mobile-links">
+          <a href="../../#services"><span data-lang="en">Services</span><span data-lang="es">Servicios</span><span class="material-symbols-rounded" aria-hidden="true">chevron_right</span></a>
+          <a href="../../#approach"><span data-lang="en">Approach</span><span data-lang="es">Enfoque</span><span class="material-symbols-rounded" aria-hidden="true">chevron_right</span></a>
+          <a href="../../#contact"><span data-lang="en">Contact</span><span data-lang="es">Contacto</span><span class="material-symbols-rounded" aria-hidden="true">chevron_right</span></a>
+        </div>
+      </div>
     </div>
   </header>
-
-  <main>
-    <section class="block">
-      <div class="container guide">
-        <div class="section-head">
-          <span class="overline"><span data-lang="en">Guide</span><span data-lang="es">Guía</span></span>
-          <h2><span data-lang="en">Set up the AI assistant</span><span data-lang="es">Configura el asistente de IA</span></h2>
-          <p>
-            <span data-lang="en">Describe a moment, like "dinner with friends, upbeat but not too loud", and Lumina Sound builds a Mix from your own library. The AI model runs on your own computer or NAS: Lumina Sound includes no AI model, runs no server and has no subscription.</span>
-            <span data-lang="es">Describe un momento, como "cena con amigos, animada pero no muy alta", y Lumina Sound crea un mix con tu propia biblioteca. El modelo de IA se ejecuta en tu propio ordenador o NAS: Lumina Sound no incluye ningún modelo de IA, no tiene servidores propios ni suscripción.</span>
-          </p>
-          <div class="toc">
-            <a class="btn btn-outlined btn-small" href="#what-you-need"><span data-lang="en">What you need</span><span data-lang="es">Qué necesitas</span></a>
-            <a class="btn btn-outlined btn-small" href="#model"><span data-lang="en">Which model</span><span data-lang="es">Qué modelo</span></a>
-            <a class="btn btn-outlined btn-small" href="#setup"><span data-lang="en">Install</span><span data-lang="es">Instalar</span></a>
-            <a class="btn btn-outlined btn-small" href="#connect"><span data-lang="en">Connect the app</span><span data-lang="es">Conectar la app</span></a>
-            <a class="btn btn-outlined btn-small" href="#troubleshooting"><span data-lang="en">Troubleshooting</span><span data-lang="es">Problemas</span></a>
+  <div class="subbar accent-lumina">
+    <div class="container bar">
+      <a class="subbar-name" href="../../lumina-sound/"><img src="../../assets/lumina-sound-icon.png" alt="" width="28" height="28">Lumina Sound</a>
+      <nav class="tabs-nav" aria-label="Lumina Sound">
+        <a href="../../lumina-sound/"><span data-lang="en">Overview</span><span data-lang="es">Resumen</span></a>
+        <a href="../../lumina-sound/features/"><span data-lang="en">Features</span><span data-lang="es">Funciones</span></a>
+        <a href="../../lumina-sound/#download"><span data-lang="en">Download</span><span data-lang="es">Descargar</span></a>
+        <details class="nav-menu current">
+          <summary><span data-lang="en">Guides</span><span data-lang="es">Guías</span><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></summary>
+          <div class="menu-panel">
+            <a href="../../lumina-sound/home-server/"><span data-lang="en">Play from your home server</span><span data-lang="es">Reproduce desde tu servidor</span></a>
+            <a href="../../lumina-sound/ai-assistant/"><span data-lang="en">AI assistant</span><span data-lang="es">Asistente de IA</span></a>
           </div>
-        </div>
-
-        <section id="what-you-need">
-          <h3><span class="material-symbols-rounded" aria-hidden="true">checklist</span><span data-lang="en">What you need</span><span data-lang="es">Qué necesitas</span></h3>
-          <ul>
-            <li><span data-lang="en"><strong>A computer or NAS on the same network</strong> as the device running Lumina Sound, turned on while you use the assistant.</span><span data-lang="es"><strong>Un ordenador o NAS en la misma red</strong> que el dispositivo con Lumina Sound, encendido mientras uses el asistente.</span></li>
-            <li><span data-lang="en"><strong>Free AI server software:</strong> Ollama (recommended) or LM Studio.</span><span data-lang="es"><strong>Software de servidor de IA gratuito:</strong> Ollama (recomendado) o LM Studio.</span></li>
-            <li><span data-lang="en"><strong>About 3 GB of free memory</strong> for a 3B model, and about 2 GB of disk space for it.</span><span data-lang="es"><strong>Unos 3 GB de memoria libre</strong> para un modelo de 3B, y unos 2 GB de disco para guardarlo.</span></li>
-            <li><span data-lang="en"><strong>Lumina Sound with Premium.</strong> The AI assistant is a Premium feature.</span><span data-lang="es"><strong>Lumina Sound con Premium.</strong> El asistente de IA es una función Premium.</span></li>
-            <li><span data-lang="en"><strong>On iPhone and iPad,</strong> allow Lumina Sound to access the local network when iOS asks.</span><span data-lang="es"><strong>En iPhone y iPad,</strong> permite que Lumina Sound acceda a la red local cuando iOS lo pida.</span></li>
-          </ul>
-          <p class="note"><span data-lang="en"><strong>What is sent, and where:</strong> your request, your library's genre names and any artist names you mention go only to the server you set up. Song titles and files never leave your device, and nothing goes to Kronos Tech.</span><span data-lang="es"><strong>Qué se envía y adónde:</strong> tu petición, los nombres de los géneros de tu biblioteca y los artistas que menciones van solo al servidor que configures. Los títulos y archivos de las canciones nunca salen de tu dispositivo, y nada llega a Kronos Tech.</span></p>
-        </section>
-
-        <section id="model">
-          <h3><span class="material-symbols-rounded" aria-hidden="true">memory</span><span data-lang="en">Which model</span><span data-lang="es">Qué modelo elegir</span></h3>
-          <div class="table-wrap">
-            <table>
-              <thead><tr>
-                <th><span data-lang="en">Your hardware</span><span data-lang="es">Tu equipo</span></th>
-                <th><span data-lang="en">Model</span><span data-lang="es">Modelo</span></th>
-                <th><span data-lang="en">What to expect</span><span data-lang="es">Qué esperar</span></th>
-              </tr></thead>
-              <tbody>
-                <tr><td><span data-lang="en">Raspberry Pi 5 (8 GB) or a NAS with 8 GB of RAM, no graphics card</span><span data-lang="es">Raspberry Pi 5 (8 GB) o un NAS con 8 GB de RAM, sin tarjeta gráfica</span></td><td><code>qwen2.5:3b</code></td><td><span data-lang="en">Tested on a Raspberry Pi 5: the first request takes about a minute while the model loads, and later requests about 15 seconds.</span><span data-lang="es">Probado en una Raspberry Pi 5: la primera petición tarda cerca de un minuto mientras se carga el modelo, y las siguientes unos 15 segundos.</span></td></tr>
-                <tr><td><span data-lang="en">A PC or Mac with 8 GB of RAM</span><span data-lang="es">Un PC o Mac con 8 GB de RAM</span></td><td><code>qwen2.5:3b</code></td><td><span data-lang="en">Faster than a Raspberry Pi.</span><span data-lang="es">Más rápido que en una Raspberry Pi.</span></td></tr>
-                <tr><td><span data-lang="en">16 GB of RAM, an Apple M-series Mac, or a graphics card with 8 GB or more</span><span data-lang="es">16 GB de RAM, un Mac con chip Apple serie M o una tarjeta gráfica de 8 GB o más</span></td><td><code>qwen2.5:7b</code>, <code>llama3.1:8b</code></td><td><span data-lang="en">7B–8B models understand requests better. They need about 6 GB of memory or a graphics card.</span><span data-lang="es">Los modelos de 7B–8B entienden mejor las peticiones. Necesitan unos 6 GB de memoria o una tarjeta gráfica.</span></td></tr>
-                <tr><td><span data-lang="en">Less than 4 GB of free memory</span><span data-lang="es">Menos de 4 GB de memoria libre</span></td><td><span data-lang="en">1.5B or smaller</span><span data-lang="es">1.5B o menos</span></td><td><span data-lang="en"><strong>Not recommended.</strong> They often invent filters you did not ask for.</span><span data-lang="es"><strong>No se recomiendan.</strong> Suelen inventar filtros que no pediste.</span></td></tr>
-              </tbody>
-            </table>
+        </details>
+        <details class="nav-menu">
+          <summary><span data-lang="en">Legal</span><span data-lang="es">Legal</span><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></summary>
+          <div class="menu-panel">
+            <a href="/lumina-sound-privacy/"><span data-lang="en">Privacy policy</span><span data-lang="es">Política de privacidad</span></a>
+            <a href="../../lumina-sound/terms/"><span data-lang="en">Terms of Service</span><span data-lang="es">Términos del Servicio</span></a>
           </div>
-          <p><span data-lang="en">Ollama frees the model's memory after 5 minutes without requests, so the next request is slower again while it reloads.</span><span data-lang="es">Ollama libera la memoria del modelo tras 5 minutos sin peticiones, así que la siguiente vuelve a ser más lenta mientras se recarga.</span></p>
-        </section>
+        </details>
+      </nav>
+      <a class="btn btn-primary btn-sm cta" href="../../lumina-sound/#download"><span class="material-symbols-rounded" aria-hidden="true">download</span><span data-lang="en">Download</span><span data-lang="es">Descargar</span></a>
+    </div>
+  </div>
+  <nav class="breadcrumb" aria-label="Breadcrumb"><div class="container"><ol>
+    <li><a href="../">Lumina Sound</a></li><li><span data-lang="en">Guides</span><span data-lang="es">Guías</span></li><li aria-current="page"><span data-lang="en">Set up the AI assistant</span><span data-lang="es">Configura el asistente de IA</span></li>
+  </ol></div></nav>
 
-        <section id="setup">
-          <h3><span class="material-symbols-rounded" aria-hidden="true">download</span><span data-lang="en">Choose your setup</span><span data-lang="es">Elige tu instalación</span></h3>
-          <ul>
-            <li><span data-lang="en"><a href="#ollama-app">Option A</a>: Ollama on a Windows PC or a Mac.</span><span data-lang="es"><a href="#ollama-app">Opción A</a>: Ollama en un PC con Windows o un Mac.</span></li>
-            <li><span data-lang="en"><a href="#lm-studio">Option B</a>: LM Studio on a PC or Mac.</span><span data-lang="es"><a href="#lm-studio">Opción B</a>: LM Studio en un PC o Mac.</span></li>
-            <li><span data-lang="en"><a href="#linux">Option C</a>: Ollama on Linux or a Raspberry Pi, without Docker.</span><span data-lang="es"><a href="#linux">Opción C</a>: Ollama en Linux o una Raspberry Pi, sin Docker.</span></li>
-            <li><span data-lang="en"><a href="#docker">Option D</a>: Ollama in Docker (any server or NAS that runs Docker, Portainer or OpenMediaVault).</span><span data-lang="es"><a href="#docker">Opción D</a>: Ollama en Docker (cualquier servidor o NAS con Docker, Portainer u OpenMediaVault).</span></li>
-            <li><span data-lang="en"><a href="#nas">Option E</a>: a NAS app store (Synology, QNAP, Unraid, TrueNAS and others).</span><span data-lang="es"><a href="#nas">Opción E</a>: la tienda de apps de un NAS (Synology, QNAP, Unraid, TrueNAS y otros).</span></li>
-          </ul>
-          <p class="note"><span data-lang="en"><strong>Give the server a fixed IP address</strong> (a DHCP reservation in your router), or the address saved in Lumina Sound stops working when it changes.</span><span data-lang="es"><strong>Dale al servidor una IP fija</strong> (una reserva DHCP en el router), o la dirección guardada en Lumina Sound dejará de funcionar cuando cambie.</span></p>
-        </section>
-
-        <section id="ollama-app">
-          <h3><span class="material-symbols-rounded" aria-hidden="true">computer</span><span data-lang="en">Option A · Ollama on Windows or Mac</span><span data-lang="es">Opción A · Ollama en Windows o Mac</span></h3>
-          <p><span data-lang="en">Needs Windows 10 22H2 or newer, or macOS 14 Sonoma or newer.</span><span data-lang="es">Necesita Windows 10 22H2 o posterior, o macOS 14 Sonoma o posterior.</span></p>
-          <ol>
-            <li><span data-lang="en">Install Ollama from <a href="https://ollama.com" target="_blank" rel="noopener">ollama.com</a>.</span><span data-lang="es">Instala Ollama desde <a href="https://ollama.com" target="_blank" rel="noopener">ollama.com</a>.</span></li>
-            <li><span data-lang="en">Open a terminal and download a model:</span><span data-lang="es">Abre una terminal y descarga un modelo:</span>
-              <pre><code>ollama pull qwen2.5:3b</code></pre></li>
-            <li><span data-lang="en">Let it accept connections from other devices. By default Ollama only accepts connections from the same computer.</span><span data-lang="es">Permite que acepte conexiones de otros dispositivos. Por defecto, Ollama solo acepta conexiones desde el mismo ordenador.</span>
-              <ul>
-                <li><span data-lang="en"><strong>Windows:</strong> quit Ollama from the taskbar, add a user environment variable named <code>OLLAMA_HOST</code> with the value <code>0.0.0.0:11434</code>, then open Ollama again from the Start menu.</span><span data-lang="es"><strong>Windows:</strong> cierra Ollama desde la barra de tareas, añade una variable de entorno de usuario llamada <code>OLLAMA_HOST</code> con el valor <code>0.0.0.0:11434</code> y vuelve a abrir Ollama desde el menú Inicio.</span></li>
-                <li><span data-lang="en"><strong>Mac:</strong> run this in Terminal, then quit and reopen Ollama:</span><span data-lang="es"><strong>Mac:</strong> ejecuta esto en Terminal y luego cierra y vuelve a abrir Ollama:</span>
-                  <pre><code>launchctl setenv OLLAMA_HOST "0.0.0.0:11434"</code></pre></li>
-              </ul></li>
-            <li><span data-lang="en">Find the computer's local IP address, for example <code>192.168.1.20</code>, and <a href="#connect">connect Lumina Sound</a> with <code>http://192.168.1.20:11434/v1</code>.</span><span data-lang="es">Busca la dirección IP local del ordenador, por ejemplo <code>192.168.1.20</code>, y <a href="#connect">conecta Lumina Sound</a> con <code>http://192.168.1.20:11434/v1</code>.</span></li>
-          </ol>
-          <p class="note"><span data-lang="en">If your firewall asks, allow Ollama on private networks.</span><span data-lang="es">Si el firewall lo pregunta, permite Ollama en redes privadas.</span></p>
-        </section>
-
-        <section id="lm-studio">
-          <h3><span class="material-symbols-rounded" aria-hidden="true">desktop_windows</span><span data-lang="en">Option B · LM Studio</span><span data-lang="es">Opción B · LM Studio</span></h3>
-          <p><span data-lang="en">Runs on Windows and Linux, and on Macs with Apple silicon (M1 or newer) and macOS 14 or newer.</span><span data-lang="es">Funciona en Windows y Linux, y en Mac con chip Apple (M1 o posterior) y macOS 14 o posterior.</span></p>
-          <ol>
-            <li><span data-lang="en">Install LM Studio from <a href="https://lmstudio.ai" target="_blank" rel="noopener">lmstudio.ai</a> and download a model, such as Qwen 2.5 3B Instruct (or 7B on a stronger computer).</span><span data-lang="es">Instala LM Studio desde <a href="https://lmstudio.ai" target="_blank" rel="noopener">lmstudio.ai</a> y descarga un modelo, como Qwen 2.5 3B Instruct (o 7B en un ordenador más potente).</span></li>
-            <li><span data-lang="en">In the <strong>Developer</strong> tab, turn on <strong>Start server</strong>, and turn on <strong>Serve on Local Network</strong> in the server settings.</span><span data-lang="es">En la pestaña <strong>Developer</strong>, activa <strong>Start server</strong> y, en los ajustes del servidor, activa <strong>Serve on Local Network</strong>.</span></li>
-            <li><span data-lang="en"><a href="#connect">Connect Lumina Sound</a> with <code>http://192.168.1.20:1234/v1</code> (your computer's IP), and the model name exactly as LM Studio shows it.</span><span data-lang="es"><a href="#connect">Conecta Lumina Sound</a> con <code>http://192.168.1.20:1234/v1</code> (la IP de tu ordenador) y el nombre del modelo exactamente como lo muestra LM Studio.</span></li>
-          </ol>
-        </section>
-
-        <section id="linux">
-          <h3><span class="material-symbols-rounded" aria-hidden="true">terminal</span><span data-lang="en">Option C · Linux or Raspberry Pi, without Docker</span><span data-lang="es">Opción C · Linux o Raspberry Pi, sin Docker</span></h3>
-          <p><span data-lang="en">Needs a 64-bit system, such as Raspberry Pi OS (64-bit) or Ubuntu, on x86-64 or ARM64. Already running Docker? Use <a href="#docker">Option D</a> instead.</span><span data-lang="es">Necesita un sistema de 64 bits, como Raspberry Pi OS (64 bits) o Ubuntu, en x86-64 o ARM64. ¿Ya usas Docker? Usa la <a href="#docker">opción D</a>.</span></p>
-          <ol>
-            <li><span data-lang="en">Install Ollama:</span><span data-lang="es">Instala Ollama:</span>
-              <pre><code>curl -fsSL https://ollama.com/install.sh | sh</code></pre>
-              <span data-lang="en">Check that it runs as a service with <code>systemctl status ollama</code>.</span><span data-lang="es">Comprueba que funciona como servicio con <code>systemctl status ollama</code>.</span></li>
-            <li><span data-lang="en">Download a model:</span><span data-lang="es">Descarga un modelo:</span>
-              <pre><code>ollama pull qwen2.5:3b</code></pre></li>
-            <li><span data-lang="en">Let it accept connections from other devices. Run <code>sudo systemctl edit ollama</code>, add these lines, and save:</span><span data-lang="es">Permite que acepte conexiones de otros dispositivos. Ejecuta <code>sudo systemctl edit ollama</code>, añade estas líneas y guarda:</span>
-              <pre><code>[Service]
+  <main id="main" class="accent-lumina">
+    <header class="doc-head grid-bg">
+      <div class="container">
+        <span class="eyebrow"><span data-lang="en">Guide</span><span data-lang="es">Guía</span></span>
+        <h1><span data-lang="en">Set up the AI assistant</span><span data-lang="es">Configura el asistente de IA</span></h1>
+        <p class="lead"><span data-lang="en">Describe a moment, like "dinner with friends, upbeat but not too loud", and Lumina Sound builds a Mix from your own library. The AI model runs on your own computer or NAS: Lumina Sound includes no AI model, runs no server and has no subscription.</span><span data-lang="es">Describe un momento, como "cena con amigos, animada pero no muy alta", y Lumina Sound crea un mix con tu propia biblioteca. El modelo de IA se ejecuta en tu propio ordenador o NAS: Lumina Sound no incluye ningún modelo de IA, no tiene servidores propios ni suscripción.</span></p>
+      </div>
+    </header>
+    <div class="doc">
+      <div class="container">
+        <aside class="doc-aside">
+          <details class="toc" open>
+            <summary><span data-lang="en">On this page</span><span data-lang="es">En esta página</span></summary>
+            <ol>
+            <li><a href="#what-you-need"><span data-lang="en">What you need</span><span data-lang="es">Qué necesitas</span></a></li>
+            <li><a href="#model"><span data-lang="en">Which model</span><span data-lang="es">Qué modelo elegir</span></a></li>
+            <li><a href="#setup"><span data-lang="en">Choose your setup</span><span data-lang="es">Elige tu instalación</span></a></li>
+            <li><a href="#ollama-app"><span data-lang="en">Option A · Ollama on Windows or Mac</span><span data-lang="es">Opción A · Ollama en Windows o Mac</span></a></li>
+            <li><a href="#lm-studio"><span data-lang="en">Option B · LM Studio</span><span data-lang="es">Opción B · LM Studio</span></a></li>
+            <li><a href="#linux"><span data-lang="en">Option C · Linux or Raspberry Pi, without Docker</span><span data-lang="es">Opción C · Linux o Raspberry Pi, sin Docker</span></a></li>
+            <li><a href="#docker"><span data-lang="en">Option D · Docker</span><span data-lang="es">Opción D · Docker</span></a></li>
+            <li><a href="#nas"><span data-lang="en">Option E · NAS app stores</span><span data-lang="es">Opción E · Tiendas de apps de NAS</span></a></li>
+            <li><a href="#small-servers"><span data-lang="en">Raspberry Pi and small NAS tips</span><span data-lang="es">Consejos para Raspberry Pi y NAS pequeños</span></a></li>
+            <li><a href="#connect"><span data-lang="en">Connect Lumina Sound</span><span data-lang="es">Conecta Lumina Sound</span></a></li>
+            <li><a href="#security"><span data-lang="en">Security</span><span data-lang="es">Seguridad</span></a></li>
+            <li><a href="#troubleshooting"><span data-lang="en">Troubleshooting</span><span data-lang="es">Solución de problemas</span></a></li>
+            </ol>
+          </details>
+        </aside>
+        <div class="prose">
+<section id="what-you-need">
+<h2><span aria-hidden="true" class="material-symbols-rounded">checklist</span><span data-lang="en">What you need</span><span data-lang="es">Qué necesitas</span></h2>
+<ul>
+<li><span data-lang="en"><strong>A computer or NAS on the same network</strong> as the device running Lumina Sound, turned on while you use the assistant.</span><span data-lang="es"><strong>Un ordenador o NAS en la misma red</strong> que el dispositivo con Lumina Sound, encendido mientras uses el asistente.</span></li>
+<li><span data-lang="en"><strong>Free AI server software:</strong> Ollama (recommended) or LM Studio.</span><span data-lang="es"><strong>Software de servidor de IA gratuito:</strong> Ollama (recomendado) o LM Studio.</span></li>
+<li><span data-lang="en"><strong>About 3 GB of free memory</strong> for a 3B model, and about 2 GB of disk space for it.</span><span data-lang="es"><strong>Unos 3 GB de memoria libre</strong> para un modelo de 3B, y unos 2 GB de disco para guardarlo.</span></li>
+<li><span data-lang="en"><strong>Lumina Sound with Premium.</strong> The AI assistant is a Premium feature.</span><span data-lang="es"><strong>Lumina Sound con Premium.</strong> El asistente de IA es una función Premium.</span></li>
+<li><span data-lang="en"><strong>On iPhone and iPad,</strong> allow Lumina Sound to access the local network when iOS asks.</span><span data-lang="es"><strong>En iPhone y iPad,</strong> permite que Lumina Sound acceda a la red local cuando iOS lo pida.</span></li>
+</ul>
+<div class="callout"><div><span data-lang="en"><strong>What is sent, and where:</strong> your request, your library's genre names and any artist names you mention go only to the server you set up. Song titles and files never leave your device, and nothing goes to Kronos Tech.</span><span data-lang="es"><strong>Qué se envía y adónde:</strong> tu petición, los nombres de los géneros de tu biblioteca y los artistas que menciones van solo al servidor que configures. Los títulos y archivos de las canciones nunca salen de tu dispositivo, y nada llega a Kronos Tech.</span></div></div>
+</section>
+<section id="model">
+<h2><span aria-hidden="true" class="material-symbols-rounded">memory</span><span data-lang="en">Which model</span><span data-lang="es">Qué modelo elegir</span></h2>
+<div class="table-wrap">
+<table>
+<thead><tr>
+<th><span data-lang="en">Your hardware</span><span data-lang="es">Tu equipo</span></th>
+<th><span data-lang="en">Model</span><span data-lang="es">Modelo</span></th>
+<th><span data-lang="en">What to expect</span><span data-lang="es">Qué esperar</span></th>
+</tr></thead>
+<tbody>
+<tr><td><span data-lang="en">Raspberry Pi 5 (8 GB) or a NAS with 8 GB of RAM, no graphics card</span><span data-lang="es">Raspberry Pi 5 (8 GB) o un NAS con 8 GB de RAM, sin tarjeta gráfica</span></td><td><code>qwen2.5:3b</code></td><td><span data-lang="en">Tested on a Raspberry Pi 5: the first request takes about a minute while the model loads, and later requests about 15 seconds.</span><span data-lang="es">Probado en una Raspberry Pi 5: la primera petición tarda cerca de un minuto mientras se carga el modelo, y las siguientes unos 15 segundos.</span></td></tr>
+<tr><td><span data-lang="en">A PC or Mac with 8 GB of RAM</span><span data-lang="es">Un PC o Mac con 8 GB de RAM</span></td><td><code>qwen2.5:3b</code></td><td><span data-lang="en">Faster than a Raspberry Pi.</span><span data-lang="es">Más rápido que en una Raspberry Pi.</span></td></tr>
+<tr><td><span data-lang="en">16 GB of RAM, an Apple M-series Mac, or a graphics card with 8 GB or more</span><span data-lang="es">16 GB de RAM, un Mac con chip Apple serie M o una tarjeta gráfica de 8 GB o más</span></td><td><code>qwen2.5:7b</code>, <code>llama3.1:8b</code></td><td><span data-lang="en">7B–8B models understand requests better. They need about 6 GB of memory or a graphics card.</span><span data-lang="es">Los modelos de 7B–8B entienden mejor las peticiones. Necesitan unos 6 GB de memoria o una tarjeta gráfica.</span></td></tr>
+<tr><td><span data-lang="en">Less than 4 GB of free memory</span><span data-lang="es">Menos de 4 GB de memoria libre</span></td><td><span data-lang="en">1.5B or smaller</span><span data-lang="es">1.5B o menos</span></td><td><span data-lang="en"><strong>Not recommended.</strong> They often invent filters you did not ask for.</span><span data-lang="es"><strong>No se recomiendan.</strong> Suelen inventar filtros que no pediste.</span></td></tr>
+</tbody>
+</table>
+</div>
+<p><span data-lang="en">Ollama frees the model's memory after 5 minutes without requests, so the next request is slower again while it reloads.</span><span data-lang="es">Ollama libera la memoria del modelo tras 5 minutos sin peticiones, así que la siguiente vuelve a ser más lenta mientras se recarga.</span></p>
+</section>
+<section id="setup">
+<h2><span aria-hidden="true" class="material-symbols-rounded">download</span><span data-lang="en">Choose your setup</span><span data-lang="es">Elige tu instalación</span></h2>
+<ul>
+<li><span data-lang="en"><a href="#ollama-app">Option A</a>: Ollama on a Windows PC or a Mac.</span><span data-lang="es"><a href="#ollama-app">Opción A</a>: Ollama en un PC con Windows o un Mac.</span></li>
+<li><span data-lang="en"><a href="#lm-studio">Option B</a>: LM Studio on a PC or Mac.</span><span data-lang="es"><a href="#lm-studio">Opción B</a>: LM Studio en un PC o Mac.</span></li>
+<li><span data-lang="en"><a href="#linux">Option C</a>: Ollama on Linux or a Raspberry Pi, without Docker.</span><span data-lang="es"><a href="#linux">Opción C</a>: Ollama en Linux o una Raspberry Pi, sin Docker.</span></li>
+<li><span data-lang="en"><a href="#docker">Option D</a>: Ollama in Docker (any server or NAS that runs Docker, Portainer or OpenMediaVault).</span><span data-lang="es"><a href="#docker">Opción D</a>: Ollama en Docker (cualquier servidor o NAS con Docker, Portainer u OpenMediaVault).</span></li>
+<li><span data-lang="en"><a href="#nas">Option E</a>: a NAS app store (Synology, QNAP, Unraid, TrueNAS and others).</span><span data-lang="es"><a href="#nas">Opción E</a>: la tienda de apps de un NAS (Synology, QNAP, Unraid, TrueNAS y otros).</span></li>
+</ul>
+<div class="callout"><div><span data-lang="en"><strong>Give the server a fixed IP address</strong> (a DHCP reservation in your router), or the address saved in Lumina Sound stops working when it changes.</span><span data-lang="es"><strong>Dale al servidor una IP fija</strong> (una reserva DHCP en el router), o la dirección guardada en Lumina Sound dejará de funcionar cuando cambie.</span></div></div>
+</section>
+<section id="ollama-app">
+<h2><span aria-hidden="true" class="material-symbols-rounded">computer</span><span data-lang="en">Option A · Ollama on Windows or Mac</span><span data-lang="es">Opción A · Ollama en Windows o Mac</span></h2>
+<p><span data-lang="en">Needs Windows 10 22H2 or newer, or macOS 14 Sonoma or newer.</span><span data-lang="es">Necesita Windows 10 22H2 o posterior, o macOS 14 Sonoma o posterior.</span></p>
+<ol>
+<li><span data-lang="en">Install Ollama from <a href="https://ollama.com" rel="noopener" target="_blank">ollama.com</a>.</span><span data-lang="es">Instala Ollama desde <a href="https://ollama.com" rel="noopener" target="_blank">ollama.com</a>.</span></li>
+<li><span data-lang="en">Open a terminal and download a model:</span><span data-lang="es">Abre una terminal y descarga un modelo:</span>
+<pre><code>ollama pull qwen2.5:3b</code></pre></li>
+<li><span data-lang="en">Let it accept connections from other devices. By default Ollama only accepts connections from the same computer.</span><span data-lang="es">Permite que acepte conexiones de otros dispositivos. Por defecto, Ollama solo acepta conexiones desde el mismo ordenador.</span>
+<ul>
+<li><span data-lang="en"><strong>Windows:</strong> quit Ollama from the taskbar, add a user environment variable named <code>OLLAMA_HOST</code> with the value <code>0.0.0.0:11434</code>, then open Ollama again from the Start menu.</span><span data-lang="es"><strong>Windows:</strong> cierra Ollama desde la barra de tareas, añade una variable de entorno de usuario llamada <code>OLLAMA_HOST</code> con el valor <code>0.0.0.0:11434</code> y vuelve a abrir Ollama desde el menú Inicio.</span></li>
+<li><span data-lang="en"><strong>Mac:</strong> run this in Terminal, then quit and reopen Ollama:</span><span data-lang="es"><strong>Mac:</strong> ejecuta esto en Terminal y luego cierra y vuelve a abrir Ollama:</span>
+<pre><code>launchctl setenv OLLAMA_HOST "0.0.0.0:11434"</code></pre></li>
+</ul></li>
+<li><span data-lang="en">Find the computer's local IP address, for example <code>192.168.1.20</code>, and <a href="#connect">connect Lumina Sound</a> with <code>http://192.168.1.20:11434/v1</code>.</span><span data-lang="es">Busca la dirección IP local del ordenador, por ejemplo <code>192.168.1.20</code>, y <a href="#connect">conecta Lumina Sound</a> con <code>http://192.168.1.20:11434/v1</code>.</span></li>
+</ol>
+<div class="callout"><div><span data-lang="en">If your firewall asks, allow Ollama on private networks.</span><span data-lang="es">Si el firewall lo pregunta, permite Ollama en redes privadas.</span></div></div>
+</section>
+<section id="lm-studio">
+<h2><span aria-hidden="true" class="material-symbols-rounded">desktop_windows</span><span data-lang="en">Option B · LM Studio</span><span data-lang="es">Opción B · LM Studio</span></h2>
+<p><span data-lang="en">Runs on Windows and Linux, and on Macs with Apple silicon (M1 or newer) and macOS 14 or newer.</span><span data-lang="es">Funciona en Windows y Linux, y en Mac con chip Apple (M1 o posterior) y macOS 14 o posterior.</span></p>
+<ol>
+<li><span data-lang="en">Install LM Studio from <a href="https://lmstudio.ai" rel="noopener" target="_blank">lmstudio.ai</a> and download a model, such as Qwen 2.5 3B Instruct (or 7B on a stronger computer).</span><span data-lang="es">Instala LM Studio desde <a href="https://lmstudio.ai" rel="noopener" target="_blank">lmstudio.ai</a> y descarga un modelo, como Qwen 2.5 3B Instruct (o 7B en un ordenador más potente).</span></li>
+<li><span data-lang="en">In the <strong>Developer</strong> tab, turn on <strong>Start server</strong>, and turn on <strong>Serve on Local Network</strong> in the server settings.</span><span data-lang="es">En la pestaña <strong>Developer</strong>, activa <strong>Start server</strong> y, en los ajustes del servidor, activa <strong>Serve on Local Network</strong>.</span></li>
+<li><span data-lang="en"><a href="#connect">Connect Lumina Sound</a> with <code>http://192.168.1.20:1234/v1</code> (your computer's IP), and the model name exactly as LM Studio shows it.</span><span data-lang="es"><a href="#connect">Conecta Lumina Sound</a> con <code>http://192.168.1.20:1234/v1</code> (la IP de tu ordenador) y el nombre del modelo exactamente como lo muestra LM Studio.</span></li>
+</ol>
+</section>
+<section id="linux">
+<h2><span aria-hidden="true" class="material-symbols-rounded">terminal</span><span data-lang="en">Option C · Linux or Raspberry Pi, without Docker</span><span data-lang="es">Opción C · Linux o Raspberry Pi, sin Docker</span></h2>
+<p><span data-lang="en">Needs a 64-bit system, such as Raspberry Pi OS (64-bit) or Ubuntu, on x86-64 or ARM64. Already running Docker? Use <a href="#docker">Option D</a> instead.</span><span data-lang="es">Necesita un sistema de 64 bits, como Raspberry Pi OS (64 bits) o Ubuntu, en x86-64 o ARM64. ¿Ya usas Docker? Usa la <a href="#docker">opción D</a>.</span></p>
+<ol>
+<li><span data-lang="en">Install Ollama:</span><span data-lang="es">Instala Ollama:</span>
+<pre><code>curl -fsSL https://ollama.com/install.sh | sh</code></pre>
+<span data-lang="en">Check that it runs as a service with <code>systemctl status ollama</code>.</span><span data-lang="es">Comprueba que funciona como servicio con <code>systemctl status ollama</code>.</span></li>
+<li><span data-lang="en">Download a model:</span><span data-lang="es">Descarga un modelo:</span>
+<pre><code>ollama pull qwen2.5:3b</code></pre></li>
+<li><span data-lang="en">Let it accept connections from other devices. Run <code>sudo systemctl edit ollama</code>, add these lines, and save:</span><span data-lang="es">Permite que acepte conexiones de otros dispositivos. Ejecuta <code>sudo systemctl edit ollama</code>, añade estas líneas y guarda:</span>
+<pre><code>[Service]
 Environment="OLLAMA_HOST=0.0.0.0:11434"</code></pre>
-              <span data-lang="en">Then restart it:</span><span data-lang="es">Después reinícialo:</span>
-              <pre><code>sudo systemctl daemon-reload
+<span data-lang="en">Then restart it:</span><span data-lang="es">Después reinícialo:</span>
+<pre><code>sudo systemctl daemon-reload
 sudo systemctl restart ollama</code></pre></li>
-            <li><span data-lang="en"><code>hostname -I</code> shows the server's IP. <a href="#connect">Connect Lumina Sound</a> with <code>http://&lt;server IP&gt;:11434/v1</code>.</span><span data-lang="es"><code>hostname -I</code> muestra la IP del servidor. <a href="#connect">Conecta Lumina Sound</a> con <code>http://&lt;IP del servidor&gt;:11434/v1</code>.</span></li>
-          </ol>
-          <p class="note"><span data-lang="en">On a Raspberry Pi, read <a href="#small-servers">Raspberry Pi and small NAS tips</a> too.</span><span data-lang="es">En una Raspberry Pi, lee también <a href="#small-servers">Consejos para Raspberry Pi y NAS pequeños</a>.</span></p>
-        </section>
-
-        <section id="docker">
-          <h3><span class="material-symbols-rounded" aria-hidden="true">deployed_code</span><span data-lang="en">Option D · Docker</span><span data-lang="es">Opción D · Docker</span></h3>
-          <p><span data-lang="en">Works on any 64-bit server or NAS that runs Docker. The Ollama container already accepts connections from other devices.</span><span data-lang="es">Funciona en cualquier servidor o NAS de 64 bits con Docker. El contenedor de Ollama ya acepta conexiones de otros dispositivos.</span></p>
-          <h4><span data-lang="en">With a single command</span><span data-lang="es">Con un solo comando</span></h4>
-          <pre><code>docker run -d --name ollama --restart unless-stopped \
+<li><span data-lang="en"><code>hostname -I</code> shows the server's IP. <a href="#connect">Connect Lumina Sound</a> with <code>http://&lt;server IP&gt;:11434/v1</code>.</span><span data-lang="es"><code>hostname -I</code> muestra la IP del servidor. <a href="#connect">Conecta Lumina Sound</a> con <code>http://&lt;IP del servidor&gt;:11434/v1</code>.</span></li>
+</ol>
+<div class="callout"><div><span data-lang="en">On a Raspberry Pi, read <a href="#small-servers">Raspberry Pi and small NAS tips</a> too.</span><span data-lang="es">En una Raspberry Pi, lee también <a href="#small-servers">Consejos para Raspberry Pi y NAS pequeños</a>.</span></div></div>
+</section>
+<section id="docker">
+<h2><span aria-hidden="true" class="material-symbols-rounded">deployed_code</span><span data-lang="en">Option D · Docker</span><span data-lang="es">Opción D · Docker</span></h2>
+<p><span data-lang="en">Works on any 64-bit server or NAS that runs Docker. The Ollama container already accepts connections from other devices.</span><span data-lang="es">Funciona en cualquier servidor o NAS de 64 bits con Docker. El contenedor de Ollama ya acepta conexiones de otros dispositivos.</span></p>
+<h3><span data-lang="en">With a single command</span><span data-lang="es">Con un solo comando</span></h3>
+<pre><code>docker run -d --name ollama --restart unless-stopped \
   -p 11434:11434 -v /srv/appdata/ollama:/root/.ollama ollama/ollama
 docker exec -it ollama ollama pull qwen2.5:3b</code></pre>
-          <p><span data-lang="en">Change <code>/srv/appdata/ollama</code> to a folder on your SSD or hard disk, so models survive updates.</span><span data-lang="es">Cambia <code>/srv/appdata/ollama</code> por una carpeta de tu SSD o disco duro, para que los modelos sobrevivan a las actualizaciones.</span></p>
-          <h4><span data-lang="en">With Docker Compose, OpenMediaVault or Portainer</span><span data-lang="es">Con Docker Compose, OpenMediaVault o Portainer</span></h4>
-          <p><span data-lang="en">Save this as <code>docker-compose.yml</code> and run <code>docker compose up -d</code>. In OpenMediaVault, add it as a file in the Compose plugin and start it. In Portainer, paste it as a new stack and deploy it.</span><span data-lang="es">Guárdalo como <code>docker-compose.yml</code> y ejecuta <code>docker compose up -d</code>. En OpenMediaVault, añádelo como archivo en el complemento Compose e inícialo. En Portainer, pégalo como un nuevo stack y despliégalo.</span></p>
-          <pre><code>services:
+<p><span data-lang="en">Change <code>/srv/appdata/ollama</code> to a folder on your SSD or hard disk, so models survive updates.</span><span data-lang="es">Cambia <code>/srv/appdata/ollama</code> por una carpeta de tu SSD o disco duro, para que los modelos sobrevivan a las actualizaciones.</span></p>
+<h3><span data-lang="en">With Docker Compose, OpenMediaVault or Portainer</span><span data-lang="es">Con Docker Compose, OpenMediaVault o Portainer</span></h3>
+<p><span data-lang="en">Save this as <code>docker-compose.yml</code> and run <code>docker compose up -d</code>. In OpenMediaVault, add it as a file in the Compose plugin and start it. In Portainer, paste it as a new stack and deploy it.</span><span data-lang="es">Guárdalo como <code>docker-compose.yml</code> y ejecuta <code>docker compose up -d</code>. En OpenMediaVault, añádelo como archivo en el complemento Compose e inícialo. En Portainer, pégalo como un nuevo stack y despliégalo.</span></p>
+<pre><code>services:
   ollama:
     image: ollama/ollama
     container_name: ollama
@@ -191,113 +228,152 @@ docker exec -it ollama ollama pull qwen2.5:3b</code></pre>
     volumes:
       - /srv/appdata/ollama:/root/.ollama
     restart: unless-stopped</code></pre>
-          <p><span data-lang="en">Then download the model: <code>docker exec -it ollama ollama pull qwen2.5:3b</code>, or from the container's console in Portainer. <a href="#connect">Connect Lumina Sound</a> with <code>http://&lt;server IP&gt;:11434/v1</code>.</span><span data-lang="es">Después descarga el modelo: <code>docker exec -it ollama ollama pull qwen2.5:3b</code>, o desde la consola del contenedor en Portainer. <a href="#connect">Conecta Lumina Sound</a> con <code>http://&lt;IP del servidor&gt;:11434/v1</code>.</span></p>
-        </section>
-
-        <section id="nas">
-          <h3><span class="material-symbols-rounded" aria-hidden="true">dns</span><span data-lang="en">Option E · NAS app stores</span><span data-lang="es">Opción E · Tiendas de apps de NAS</span></h3>
-          <p><span data-lang="en"><strong>Check first:</strong> the NAS needs a 64-bit processor (x86-64, or a powerful ARM64), at least 8 GB of RAM (many ship with 2–4 GB, so you may need an upgrade) and Docker support. Entry-level ARM models can be too slow even when Docker installs.</span><span data-lang="es"><strong>Comprueba antes:</strong> el NAS necesita un procesador de 64 bits (x86-64, o un ARM64 potente), al menos 8 GB de RAM (muchos traen 2–4 GB, así que quizá debas ampliarla) y soporte de Docker. Los modelos ARM de gama de entrada pueden ser demasiado lentos aunque Docker se instale.</span></p>
-          <div class="table-wrap">
-            <table>
-              <thead><tr>
-                <th>NAS</th>
-                <th><span data-lang="en">How to install</span><span data-lang="es">Cómo instalarlo</span></th>
-              </tr></thead>
-              <tbody>
-                <tr><td>Synology</td><td><span data-lang="en">Container Manager (DSM 7.2 or newer): create a project with the Compose file from <a href="#docker">Option D</a>. Works well on x86 "Plus" models; most "j" and value models are too slow or not supported.</span><span data-lang="es">Container Manager (DSM 7.2 o posterior): crea un proyecto con el archivo Compose de la <a href="#docker">opción D</a>. Funciona bien en los modelos x86 "Plus"; la mayoría de modelos "j" y económicos son demasiado lentos o no son compatibles.</span></td></tr>
-                <tr><td>QNAP</td><td><span data-lang="en">Container Station: create an application with the Compose file from Option D. x86 models recommended.</span><span data-lang="es">Container Station: crea una aplicación con el archivo Compose de la opción D. Se recomiendan modelos x86.</span></td></tr>
-                <tr><td>Asustor</td><td><span data-lang="en">Install Docker Engine and Portainer from App Central, then follow Option D. x86 models recommended.</span><span data-lang="es">Instala Docker Engine y Portainer desde App Central y sigue la opción D. Se recomiendan modelos x86.</span></td></tr>
-                <tr><td>TerraMaster</td><td><span data-lang="en">Docker Manager (TOS), with the <code>ollama/ollama</code> image and port 11434. Check the RAM first.</span><span data-lang="es">Docker Manager (TOS), con la imagen <code>ollama/ollama</code> y el puerto 11434. Revisa antes la RAM.</span></td></tr>
-                <tr><td>UGREEN NASync</td><td><span data-lang="en">The Docker app, with the Compose file from Option D. x86 models with 8 GB of RAM or more.</span><span data-lang="es">La app Docker, con el archivo Compose de la opción D. Modelos x86 con 8 GB de RAM o más.</span></td></tr>
-                <tr><td>Unraid</td><td><span data-lang="en">Apps (Community Applications): search for "Ollama", install it and keep port 11434.</span><span data-lang="es">Apps (Community Applications): busca "Ollama", instálalo y deja el puerto 11434.</span></td></tr>
-                <tr><td>TrueNAS SCALE</td><td><span data-lang="en">Apps: install Ollama from the catalog if it's listed, or add a custom app with the <code>ollama/ollama</code> image and port 11434.</span><span data-lang="es">Apps: instala Ollama desde el catálogo si aparece, o añade una app personalizada con la imagen <code>ollama/ollama</code> y el puerto 11434.</span></td></tr>
-                <tr><td>Proxmox</td><td><span data-lang="en">Create a Debian or Ubuntu container or VM with 8 GB of RAM or more, then follow <a href="#linux">Option C</a>.</span><span data-lang="es">Crea un contenedor o una VM de Debian o Ubuntu con 8 GB de RAM o más y sigue la <a href="#linux">opción C</a>.</span></td></tr>
-              </tbody>
-            </table>
-          </div>
-          <p><span data-lang="en">After installing, download the model from the container's terminal with <code>ollama pull qwen2.5:3b</code>.</span><span data-lang="es">Tras instalarlo, descarga el modelo desde la terminal del contenedor con <code>ollama pull qwen2.5:3b</code>.</span></p>
-        </section>
-
-        <section id="small-servers">
-          <h3><span class="material-symbols-rounded" aria-hidden="true">developer_board</span><span data-lang="en">Raspberry Pi and small NAS tips</span><span data-lang="es">Consejos para Raspberry Pi y NAS pequeños</span></h3>
-          <p><span data-lang="en">These come from testing on a Raspberry Pi 5 (8 GB) that also runs other home services. With them, the other services kept working normally while the assistant answered.</span><span data-lang="es">Salen de pruebas en una Raspberry Pi 5 (8 GB) que también ejecuta otros servicios de casa. Con ellos, los demás servicios siguieron funcionando con normalidad mientras el asistente respondía.</span></p>
-          <ul>
-            <li><span data-lang="en"><strong>Cooling:</strong> use the Active Cooler or a case fan. Under load the Pi reached 79 °C; it slows down at 80 °C. Check with <code>vcgencmd measure_temp</code> and <code>vcgencmd get_throttled</code> (<code>0x0</code> means it never slowed down).</span><span data-lang="es"><strong>Refrigeración:</strong> usa el Active Cooler o un ventilador en la caja. Con carga, la Pi llegó a 79 °C; se ralentiza a 80 °C. Compruébalo con <code>vcgencmd measure_temp</code> y <code>vcgencmd get_throttled</code> (<code>0x0</code> significa que nunca se ralentizó).</span></li>
-            <li><span data-lang="en"><strong>Storage:</strong> keep the models on an SSD or hard disk, not the microSD card. They load faster.</span><span data-lang="es"><strong>Almacenamiento:</strong> guarda los modelos en un SSD o disco duro, no en la tarjeta microSD. Cargan más rápido.</span></li>
-            <li><span data-lang="en"><strong>Leave room for other services</strong> by limiting the container. Add these lines to the <code>ollama</code> service in the Compose file:</span><span data-lang="es"><strong>Deja sitio a los demás servicios</strong> limitando el contenedor. Añade estas líneas al servicio <code>ollama</code> del archivo Compose:</span>
-              <pre><code>    cpuset: "1-3"
+<p><span data-lang="en">Then download the model: <code>docker exec -it ollama ollama pull qwen2.5:3b</code>, or from the container's console in Portainer. <a href="#connect">Connect Lumina Sound</a> with <code>http://&lt;server IP&gt;:11434/v1</code>.</span><span data-lang="es">Después descarga el modelo: <code>docker exec -it ollama ollama pull qwen2.5:3b</code>, o desde la consola del contenedor en Portainer. <a href="#connect">Conecta Lumina Sound</a> con <code>http://&lt;IP del servidor&gt;:11434/v1</code>.</span></p>
+</section>
+<section id="nas">
+<h2><span aria-hidden="true" class="material-symbols-rounded">dns</span><span data-lang="en">Option E · NAS app stores</span><span data-lang="es">Opción E · Tiendas de apps de NAS</span></h2>
+<p><span data-lang="en"><strong>Check first:</strong> the NAS needs a 64-bit processor (x86-64, or a powerful ARM64), at least 8 GB of RAM (many ship with 2–4 GB, so you may need an upgrade) and Docker support. Entry-level ARM models can be too slow even when Docker installs.</span><span data-lang="es"><strong>Comprueba antes:</strong> el NAS necesita un procesador de 64 bits (x86-64, o un ARM64 potente), al menos 8 GB de RAM (muchos traen 2–4 GB, así que quizá debas ampliarla) y soporte de Docker. Los modelos ARM de gama de entrada pueden ser demasiado lentos aunque Docker se instale.</span></p>
+<div class="table-wrap">
+<table>
+<thead><tr>
+<th>NAS</th>
+<th><span data-lang="en">How to install</span><span data-lang="es">Cómo instalarlo</span></th>
+</tr></thead>
+<tbody>
+<tr><td>Synology</td><td><span data-lang="en">Container Manager (DSM 7.2 or newer): create a project with the Compose file from <a href="#docker">Option D</a>. Works well on x86 "Plus" models; most "j" and value models are too slow or not supported.</span><span data-lang="es">Container Manager (DSM 7.2 o posterior): crea un proyecto con el archivo Compose de la <a href="#docker">opción D</a>. Funciona bien en los modelos x86 "Plus"; la mayoría de modelos "j" y económicos son demasiado lentos o no son compatibles.</span></td></tr>
+<tr><td>QNAP</td><td><span data-lang="en">Container Station: create an application with the Compose file from Option D. x86 models recommended.</span><span data-lang="es">Container Station: crea una aplicación con el archivo Compose de la opción D. Se recomiendan modelos x86.</span></td></tr>
+<tr><td>Asustor</td><td><span data-lang="en">Install Docker Engine and Portainer from App Central, then follow Option D. x86 models recommended.</span><span data-lang="es">Instala Docker Engine y Portainer desde App Central y sigue la opción D. Se recomiendan modelos x86.</span></td></tr>
+<tr><td>TerraMaster</td><td><span data-lang="en">Docker Manager (TOS), with the <code>ollama/ollama</code> image and port 11434. Check the RAM first.</span><span data-lang="es">Docker Manager (TOS), con la imagen <code>ollama/ollama</code> y el puerto 11434. Revisa antes la RAM.</span></td></tr>
+<tr><td>UGREEN NASync</td><td><span data-lang="en">The Docker app, with the Compose file from Option D. x86 models with 8 GB of RAM or more.</span><span data-lang="es">La app Docker, con el archivo Compose de la opción D. Modelos x86 con 8 GB de RAM o más.</span></td></tr>
+<tr><td>Unraid</td><td><span data-lang="en">Apps (Community Applications): search for "Ollama", install it and keep port 11434.</span><span data-lang="es">Apps (Community Applications): busca "Ollama", instálalo y deja el puerto 11434.</span></td></tr>
+<tr><td>TrueNAS SCALE</td><td><span data-lang="en">Apps: install Ollama from the catalog if it's listed, or add a custom app with the <code>ollama/ollama</code> image and port 11434.</span><span data-lang="es">Apps: instala Ollama desde el catálogo si aparece, o añade una app personalizada con la imagen <code>ollama/ollama</code> y el puerto 11434.</span></td></tr>
+<tr><td>Proxmox</td><td><span data-lang="en">Create a Debian or Ubuntu container or VM with 8 GB of RAM or more, then follow <a href="#linux">Option C</a>.</span><span data-lang="es">Crea un contenedor o una VM de Debian o Ubuntu con 8 GB de RAM o más y sigue la <a href="#linux">opción C</a>.</span></td></tr>
+</tbody>
+</table>
+</div>
+<p><span data-lang="en">After installing, download the model from the container's terminal with <code>ollama pull qwen2.5:3b</code>.</span><span data-lang="es">Tras instalarlo, descarga el modelo desde la terminal del contenedor con <code>ollama pull qwen2.5:3b</code>.</span></p>
+</section>
+<section id="small-servers">
+<h2><span aria-hidden="true" class="material-symbols-rounded">developer_board</span><span data-lang="en">Raspberry Pi and small NAS tips</span><span data-lang="es">Consejos para Raspberry Pi y NAS pequeños</span></h2>
+<p><span data-lang="en">These come from testing on a Raspberry Pi 5 (8 GB) that also runs other home services. With them, the other services kept working normally while the assistant answered.</span><span data-lang="es">Salen de pruebas en una Raspberry Pi 5 (8 GB) que también ejecuta otros servicios de casa. Con ellos, los demás servicios siguieron funcionando con normalidad mientras el asistente respondía.</span></p>
+<ul>
+<li><span data-lang="en"><strong>Cooling:</strong> use the Active Cooler or a case fan. Under load the Pi reached 79 °C; it slows down at 80 °C. Check with <code>vcgencmd measure_temp</code> and <code>vcgencmd get_throttled</code> (<code>0x0</code> means it never slowed down).</span><span data-lang="es"><strong>Refrigeración:</strong> usa el Active Cooler o un ventilador en la caja. Con carga, la Pi llegó a 79 °C; se ralentiza a 80 °C. Compruébalo con <code>vcgencmd measure_temp</code> y <code>vcgencmd get_throttled</code> (<code>0x0</code> significa que nunca se ralentizó).</span></li>
+<li><span data-lang="en"><strong>Storage:</strong> keep the models on an SSD or hard disk, not the microSD card. They load faster.</span><span data-lang="es"><strong>Almacenamiento:</strong> guarda los modelos en un SSD o disco duro, no en la tarjeta microSD. Cargan más rápido.</span></li>
+<li><span data-lang="en"><strong>Leave room for other services</strong> by limiting the container. Add these lines to the <code>ollama</code> service in the Compose file:</span><span data-lang="es"><strong>Deja sitio a los demás servicios</strong> limitando el contenedor. Añade estas líneas al servicio <code>ollama</code> del archivo Compose:</span>
+<pre><code>    cpuset: "1-3"
     cpu_shares: 256
     mem_limit: 4g
     environment:
       - OLLAMA_NUM_PARALLEL=1
       - OLLAMA_MAX_LOADED_MODELS=1
       - OLLAMA_KEEP_ALIVE=5m</code></pre>
-              <span data-lang="en">This leaves core 0 free, gives Ollama a lower priority and caps it at 4 GB of RAM. <code>OLLAMA_KEEP_ALIVE</code> sets how long the model stays loaded: longer means faster requests but less free memory.</span><span data-lang="es">Así el núcleo 0 queda libre, Ollama tiene menos prioridad y como máximo 4 GB de RAM. <code>OLLAMA_KEEP_ALIVE</code> fija cuánto tiempo sigue cargado el modelo: más tiempo da peticiones más rápidas pero menos memoria libre.</span></li>
-            <li><span data-lang="en"><strong>Raspberry Pi OS ignores <code>mem_limit</code></strong> until the memory cgroup is on. Add <code>cgroup_enable=memory cgroup_memory=1</code> to the end of the single line in <code>/boot/firmware/cmdline.txt</code>, then reboot.</span><span data-lang="es"><strong>Raspberry Pi OS ignora <code>mem_limit</code></strong> hasta que se activa el cgroup de memoria. Añade <code>cgroup_enable=memory cgroup_memory=1</code> al final de la única línea de <code>/boot/firmware/cmdline.txt</code> y reinicia.</span></li>
-            <li><span data-lang="en"><strong>If you limit the cores, match the threads.</strong> Otherwise the model uses one thread per core it sees and can be up to 6 times slower, long enough for Lumina Sound to give up waiting. Create a model variant with as many threads as cores you allowed (3 here), and enter its name in Lumina Sound:</span><span data-lang="es"><strong>Si limitas los núcleos, ajusta los hilos.</strong> Si no, el modelo usa un hilo por cada núcleo que ve y puede ser hasta 6 veces más lento, tanto que Lumina Sound deja de esperar. Crea una variante del modelo con tantos hilos como núcleos permitiste (3 aquí) y escribe su nombre en Lumina Sound:</span>
-              <pre><code>docker exec -i ollama sh -c 'printf "FROM qwen2.5:3b\nPARAMETER num_thread 3\n" &gt; /tmp/Modelfile &amp;&amp; ollama create lumina-qwen -f /tmp/Modelfile'</code></pre>
-              <span data-lang="en">The model name for Lumina Sound is then <code>lumina-qwen</code>.</span><span data-lang="es">El nombre del modelo para Lumina Sound será <code>lumina-qwen</code>.</span></li>
-          </ul>
-        </section>
-
-        <section id="connect">
-          <h3><span class="material-symbols-rounded" aria-hidden="true">link</span><span data-lang="en">Connect Lumina Sound</span><span data-lang="es">Conecta Lumina Sound</span></h3>
-          <ol>
-            <li><span data-lang="en">Open <strong>Settings › AI assistant › Set up</strong> and turn on <strong>Use my own AI server</strong>.</span><span data-lang="es">Abre <strong>Ajustes › Asistente de IA › Configurar</strong> y activa <strong>Usar mi propio servidor de IA</strong>.</span></li>
-            <li><span data-lang="en">In <strong>Server address</strong>, enter the address ending in <code>/v1</code>, for example <code>http://192.168.1.20:11434/v1</code> (Ollama) or <code>http://192.168.1.20:1234/v1</code> (LM Studio). Use <code>http://</code>: self-signed HTTPS certificates are not supported.</span><span data-lang="es">En <strong>Dirección del servidor</strong>, introduce la dirección terminada en <code>/v1</code>, por ejemplo <code>http://192.168.1.20:11434/v1</code> (Ollama) o <code>http://192.168.1.20:1234/v1</code> (LM Studio). Usa <code>http://</code>: los certificados HTTPS autofirmados no son compatibles.</span></li>
-            <li><span data-lang="en">In <strong>Model</strong>, enter the exact model name, for example <code>qwen2.5:3b</code>. <code>ollama list</code> on the server shows the names.</span><span data-lang="es">En <strong>Modelo</strong>, escribe el nombre exacto del modelo, por ejemplo <code>qwen2.5:3b</code>. <code>ollama list</code> en el servidor muestra los nombres.</span></li>
-            <li><span data-lang="en">Leave <strong>API key (optional)</strong> empty unless your server requires one.</span><span data-lang="es">Deja vacía la <strong>Clave de API (opcional)</strong> salvo que tu servidor la pida.</span></li>
-            <li><span data-lang="en">Tap <strong>Test connection</strong>. When it says <strong>Connected</strong>, go to <strong>Mixes</strong>, use <strong>Ask your AI</strong> and describe what you're up to.</span><span data-lang="es">Toca <strong>Probar conexión</strong>. Cuando diga <strong>Conectado</strong>, ve a <strong>Mixes</strong>, usa <strong>Pregunta a tu IA</strong> y describe lo que estás haciendo.</span></li>
-          </ol>
-        </section>
-
-        <section id="security">
-          <h3><span class="material-symbols-rounded" aria-hidden="true">shield</span><span data-lang="en">Security</span><span data-lang="es">Seguridad</span></h3>
-          <ul>
-            <li><span data-lang="en">Keep the AI server on your home network. <strong>Never</strong> forward its port on your router: Ollama has no password, so anyone who finds it could use it.</span><span data-lang="es">Mantén el servidor de IA en tu red doméstica. <strong>Nunca</strong> redirijas su puerto en el router: Ollama no tiene contraseña, así que cualquiera que lo encuentre podría usarlo.</span></li>
-            <li><span data-lang="en">Anyone on your network can use the server, so don't turn on network access on public or shared networks.</span><span data-lang="es">Cualquiera en tu red puede usar el servidor, así que no actives el acceso de red en redes públicas o compartidas.</span></li>
-            <li><span data-lang="en">To use it away from home, connect your phone to your home network with a VPN such as WireGuard or Tailscale, as in the <a href="../home-server/#away">home server guide</a>.</span><span data-lang="es">Para usarlo fuera de casa, conecta el móvil a tu red de casa con una VPN como WireGuard o Tailscale, como en la <a href="../home-server/#away">guía del servidor en casa</a>.</span></li>
-          </ul>
-        </section>
-
-        <section id="troubleshooting">
-          <h3><span class="material-symbols-rounded" aria-hidden="true">build</span><span data-lang="en">Troubleshooting</span><span data-lang="es">Solución de problemas</span></h3>
-          <div class="table-wrap">
-            <table>
-              <thead><tr>
-                <th><span data-lang="en">What you see</span><span data-lang="es">Qué ves</span></th>
-                <th><span data-lang="en">Fix</span><span data-lang="es">Solución</span></th>
-              </tr></thead>
-              <tbody>
-                <tr><td><span data-lang="en">"Can't reach the server"</span><span data-lang="es">"No se puede conectar con el servidor"</span></td><td><span data-lang="en">Put both devices on the same network, check that the server is running and accepts network connections (step 3 of your option), and allow port 11434 (Ollama) or 1234 (LM Studio) in the firewall.</span><span data-lang="es">Pon los dos dispositivos en la misma red, comprueba que el servidor está en marcha y acepta conexiones de red (paso 3 de tu opción) y permite el puerto 11434 (Ollama) o 1234 (LM Studio) en el firewall.</span></td></tr>
-                <tr><td><span data-lang="en">"The server doesn't have the model…"</span><span data-lang="es">"El servidor no tiene el modelo…"</span></td><td><span data-lang="en">Download it on the server, or copy the exact name from <code>ollama list</code> or from the list the app shows.</span><span data-lang="es">Descárgalo en el servidor o copia el nombre exacto de <code>ollama list</code> o de la lista que muestra la app.</span></td></tr>
-                <tr><td><span data-lang="en">"…not as an OpenAI-compatible API"</span><span data-lang="es">"…no como una API compatible con OpenAI"</span></td><td><span data-lang="en">The address must end in <code>/v1</code>.</span><span data-lang="es">La dirección debe terminar en <code>/v1</code>.</span></td></tr>
-                <tr><td><span data-lang="en">"Took too long to answer"</span><span data-lang="es">"Tardó demasiado en responder"</span></td><td><span data-lang="en">Try again: the first request loads the model, and the next one is usually faster. On a Raspberry Pi, check the cooling and <a href="#small-servers">match the threads</a>. Or use a faster computer.</span><span data-lang="es">Inténtalo de nuevo: la primera petición carga el modelo y la siguiente suele ser más rápida. En una Raspberry Pi, revisa la refrigeración y <a href="#small-servers">ajusta los hilos</a>. O usa un ordenador más rápido.</span></td></tr>
-                <tr><td><span data-lang="en">"The server rejected the API key"</span><span data-lang="es">"El servidor rechazó la clave de API"</span></td><td><span data-lang="en">Check the key, or leave it empty if your server doesn't use one.</span><span data-lang="es">Revisa la clave o déjala vacía si tu servidor no usa ninguna.</span></td></tr>
-                <tr><td><span data-lang="en">"No songs match this request"</span><span data-lang="es">"Ninguna canción coincide con esta petición"</span></td><td><span data-lang="en">The assistant relies on your genre tags. Try something broader, or add genres to your songs with the tag editor.</span><span data-lang="es">El asistente se basa en las etiquetas de género. Prueba algo más amplio o añade géneros a tus canciones con el editor de etiquetas.</span></td></tr>
-                <tr><td><span data-lang="en">Worked yesterday, not today</span><span data-lang="es">Ayer funcionaba y hoy no</span></td><td><span data-lang="en">The server's IP changed: look it up again and reserve it in your router.</span><span data-lang="es">Cambió la IP del servidor: búscala de nuevo y resérvala en el router.</span></td></tr>
-                <tr><td><span data-lang="en">iPhone can't connect at home</span><span data-lang="es">El iPhone no conecta en casa</span></td><td><span data-lang="en">Settings → Privacy &amp; Security → Local Network → turn on Lumina Sound.</span><span data-lang="es">Ajustes → Privacidad y seguridad → Red local → activa Lumina Sound.</span></td></tr>
-                <tr><td><span data-lang="en">Lumina Sound opens the Premium screen</span><span data-lang="es">Lumina Sound abre la pantalla Premium</span></td><td><span data-lang="en">The AI assistant needs Premium.</span><span data-lang="es">El asistente de IA requiere Premium.</span></td></tr>
-              </tbody>
-            </table>
-          </div>
-        </section>
+<span data-lang="en">This leaves core 0 free, gives Ollama a lower priority and caps it at 4 GB of RAM. <code>OLLAMA_KEEP_ALIVE</code> sets how long the model stays loaded: longer means faster requests but less free memory.</span><span data-lang="es">Así el núcleo 0 queda libre, Ollama tiene menos prioridad y como máximo 4 GB de RAM. <code>OLLAMA_KEEP_ALIVE</code> fija cuánto tiempo sigue cargado el modelo: más tiempo da peticiones más rápidas pero menos memoria libre.</span></li>
+<li><span data-lang="en"><strong>Raspberry Pi OS ignores <code>mem_limit</code></strong> until the memory cgroup is on. Add <code>cgroup_enable=memory cgroup_memory=1</code> to the end of the single line in <code>/boot/firmware/cmdline.txt</code>, then reboot.</span><span data-lang="es"><strong>Raspberry Pi OS ignora <code>mem_limit</code></strong> hasta que se activa el cgroup de memoria. Añade <code>cgroup_enable=memory cgroup_memory=1</code> al final de la única línea de <code>/boot/firmware/cmdline.txt</code> y reinicia.</span></li>
+<li><span data-lang="en"><strong>If you limit the cores, match the threads.</strong> Otherwise the model uses one thread per core it sees and can be up to 6 times slower, long enough for Lumina Sound to give up waiting. Create a model variant with as many threads as cores you allowed (3 here), and enter its name in Lumina Sound:</span><span data-lang="es"><strong>Si limitas los núcleos, ajusta los hilos.</strong> Si no, el modelo usa un hilo por cada núcleo que ve y puede ser hasta 6 veces más lento, tanto que Lumina Sound deja de esperar. Crea una variante del modelo con tantos hilos como núcleos permitiste (3 aquí) y escribe su nombre en Lumina Sound:</span>
+<pre><code>docker exec -i ollama sh -c 'printf "FROM qwen2.5:3b\nPARAMETER num_thread 3\n" &gt; /tmp/Modelfile &amp;&amp; ollama create lumina-qwen -f /tmp/Modelfile'</code></pre>
+<span data-lang="en">The model name for Lumina Sound is then <code>lumina-qwen</code>.</span><span data-lang="es">El nombre del modelo para Lumina Sound será <code>lumina-qwen</code>.</span></li>
+</ul>
+</section>
+<section id="connect">
+<h2><span aria-hidden="true" class="material-symbols-rounded">link</span><span data-lang="en">Connect Lumina Sound</span><span data-lang="es">Conecta Lumina Sound</span></h2>
+<ol>
+<li><span data-lang="en">Open <strong>Settings › AI assistant › Set up</strong> and turn on <strong>Use my own AI server</strong>.</span><span data-lang="es">Abre <strong>Ajustes › Asistente de IA › Configurar</strong> y activa <strong>Usar mi propio servidor de IA</strong>.</span></li>
+<li><span data-lang="en">In <strong>Server address</strong>, enter the address ending in <code>/v1</code>, for example <code>http://192.168.1.20:11434/v1</code> (Ollama) or <code>http://192.168.1.20:1234/v1</code> (LM Studio). Use <code>http://</code>: self-signed HTTPS certificates are not supported.</span><span data-lang="es">En <strong>Dirección del servidor</strong>, introduce la dirección terminada en <code>/v1</code>, por ejemplo <code>http://192.168.1.20:11434/v1</code> (Ollama) o <code>http://192.168.1.20:1234/v1</code> (LM Studio). Usa <code>http://</code>: los certificados HTTPS autofirmados no son compatibles.</span></li>
+<li><span data-lang="en">In <strong>Model</strong>, enter the exact model name, for example <code>qwen2.5:3b</code>. <code>ollama list</code> on the server shows the names.</span><span data-lang="es">En <strong>Modelo</strong>, escribe el nombre exacto del modelo, por ejemplo <code>qwen2.5:3b</code>. <code>ollama list</code> en el servidor muestra los nombres.</span></li>
+<li><span data-lang="en">Leave <strong>API key (optional)</strong> empty unless your server requires one.</span><span data-lang="es">Deja vacía la <strong>Clave de API (opcional)</strong> salvo que tu servidor la pida.</span></li>
+<li><span data-lang="en">Tap <strong>Test connection</strong>. When it says <strong>Connected</strong>, go to <strong>Mixes</strong>, use <strong>Ask your AI</strong> and describe what you're up to.</span><span data-lang="es">Toca <strong>Probar conexión</strong>. Cuando diga <strong>Conectado</strong>, ve a <strong>Mixes</strong>, usa <strong>Pregunta a tu IA</strong> y describe lo que estás haciendo.</span></li>
+</ol>
+</section>
+<section id="security">
+<h2><span aria-hidden="true" class="material-symbols-rounded">shield</span><span data-lang="en">Security</span><span data-lang="es">Seguridad</span></h2>
+<ul>
+<li><span data-lang="en">Keep the AI server on your home network. <strong>Never</strong> forward its port on your router: Ollama has no password, so anyone who finds it could use it.</span><span data-lang="es">Mantén el servidor de IA en tu red doméstica. <strong>Nunca</strong> redirijas su puerto en el router: Ollama no tiene contraseña, así que cualquiera que lo encuentre podría usarlo.</span></li>
+<li><span data-lang="en">Anyone on your network can use the server, so don't turn on network access on public or shared networks.</span><span data-lang="es">Cualquiera en tu red puede usar el servidor, así que no actives el acceso de red en redes públicas o compartidas.</span></li>
+<li><span data-lang="en">To use it away from home, connect your phone to your home network with a VPN such as WireGuard or Tailscale, as in the <a href="../home-server/#away">home server guide</a>.</span><span data-lang="es">Para usarlo fuera de casa, conecta el móvil a tu red de casa con una VPN como WireGuard o Tailscale, como en la <a href="../home-server/#away">guía del servidor en casa</a>.</span></li>
+</ul>
+</section>
+<section id="troubleshooting">
+<h2><span aria-hidden="true" class="material-symbols-rounded">build</span><span data-lang="en">Troubleshooting</span><span data-lang="es">Solución de problemas</span></h2>
+<div class="table-wrap">
+<table>
+<thead><tr>
+<th><span data-lang="en">What you see</span><span data-lang="es">Qué ves</span></th>
+<th><span data-lang="en">Fix</span><span data-lang="es">Solución</span></th>
+</tr></thead>
+<tbody>
+<tr><td><span data-lang="en">"Can't reach the server"</span><span data-lang="es">"No se puede conectar con el servidor"</span></td><td><span data-lang="en">Put both devices on the same network, check that the server is running and accepts network connections (step 3 of your option), and allow port 11434 (Ollama) or 1234 (LM Studio) in the firewall.</span><span data-lang="es">Pon los dos dispositivos en la misma red, comprueba que el servidor está en marcha y acepta conexiones de red (paso 3 de tu opción) y permite el puerto 11434 (Ollama) o 1234 (LM Studio) en el firewall.</span></td></tr>
+<tr><td><span data-lang="en">"The server doesn't have the model…"</span><span data-lang="es">"El servidor no tiene el modelo…"</span></td><td><span data-lang="en">Download it on the server, or copy the exact name from <code>ollama list</code> or from the list the app shows.</span><span data-lang="es">Descárgalo en el servidor o copia el nombre exacto de <code>ollama list</code> o de la lista que muestra la app.</span></td></tr>
+<tr><td><span data-lang="en">"…not as an OpenAI-compatible API"</span><span data-lang="es">"…no como una API compatible con OpenAI"</span></td><td><span data-lang="en">The address must end in <code>/v1</code>.</span><span data-lang="es">La dirección debe terminar en <code>/v1</code>.</span></td></tr>
+<tr><td><span data-lang="en">"Took too long to answer"</span><span data-lang="es">"Tardó demasiado en responder"</span></td><td><span data-lang="en">Try again: the first request loads the model, and the next one is usually faster. On a Raspberry Pi, check the cooling and <a href="#small-servers">match the threads</a>. Or use a faster computer.</span><span data-lang="es">Inténtalo de nuevo: la primera petición carga el modelo y la siguiente suele ser más rápida. En una Raspberry Pi, revisa la refrigeración y <a href="#small-servers">ajusta los hilos</a>. O usa un ordenador más rápido.</span></td></tr>
+<tr><td><span data-lang="en">"The server rejected the API key"</span><span data-lang="es">"El servidor rechazó la clave de API"</span></td><td><span data-lang="en">Check the key, or leave it empty if your server doesn't use one.</span><span data-lang="es">Revisa la clave o déjala vacía si tu servidor no usa ninguna.</span></td></tr>
+<tr><td><span data-lang="en">"No songs match this request"</span><span data-lang="es">"Ninguna canción coincide con esta petición"</span></td><td><span data-lang="en">The assistant relies on your genre tags. Try something broader, or add genres to your songs with the tag editor.</span><span data-lang="es">El asistente se basa en las etiquetas de género. Prueba algo más amplio o añade géneros a tus canciones con el editor de etiquetas.</span></td></tr>
+<tr><td><span data-lang="en">Worked yesterday, not today</span><span data-lang="es">Ayer funcionaba y hoy no</span></td><td><span data-lang="en">The server's IP changed: look it up again and reserve it in your router.</span><span data-lang="es">Cambió la IP del servidor: búscala de nuevo y resérvala en el router.</span></td></tr>
+<tr><td><span data-lang="en">iPhone can't connect at home</span><span data-lang="es">El iPhone no conecta en casa</span></td><td><span data-lang="en">Settings → Privacy &amp; Security → Local Network → turn on Lumina Sound.</span><span data-lang="es">Ajustes → Privacidad y seguridad → Red local → activa Lumina Sound.</span></td></tr>
+<tr><td><span data-lang="en">Lumina Sound opens the Premium screen</span><span data-lang="es">Lumina Sound abre la pantalla Premium</span></td><td><span data-lang="en">The AI assistant needs Premium.</span><span data-lang="es">El asistente de IA requiere Premium.</span></td></tr>
+</tbody>
+</table>
+</div>
+</section>
+        </div>
       </div>
-    </section>
+    </div>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <div class="container">
-      <span>© <span data-year>2026</span> Kronos Tech</span>
-      <nav aria-label="Footer">
-        <a href="../../#lumina-sound">Lumina Sound</a>
-        <a href="/lumina-sound-privacy/"><span data-lang="en">Lumina Sound privacy policy</span><span data-lang="es">Privacidad de Lumina Sound</span></a>
-        <a href="/lumina-sound/terms/"><span data-lang="en">Terms of Service</span><span data-lang="es">Términos del Servicio</span></a>
-        <a href="mailto:kronostech.dev@gmail.com"><span data-lang="en">Contact</span><span data-lang="es">Contacto</span></a>
-      </nav>
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand" href="../../"><img src="../../assets/logo.png" alt="" width="32" height="32">Kronos Tech</a>
+          <p><span data-lang="en">Software development studio</span><span data-lang="es">Estudio de desarrollo de software</span></p>
+          <p>© <span data-year>2026</span> Kronos Tech</p>
+        </div>
+        <div class="footer-cols">
+        <div>
+          <h2><span data-lang="en">Products</span><span data-lang="es">Productos</span></h2>
+          <ul>
+            <li><a href="../../lumina-sound/">Lumina Sound</a></li>
+            <li><a href="../../weather-app/">Weather app</a></li>
+            <li><a href="../../dexpedia/">Dexpedia</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2><span data-lang="en">Help</span><span data-lang="es">Ayuda</span></h2>
+          <ul>
+            <li><a href="../../lumina-sound/home-server/"><span data-lang="en">Home server guide</span><span data-lang="es">Guía del servidor en casa</span></a></li>
+            <li><a href="../../lumina-sound/ai-assistant/"><span data-lang="en">AI assistant guide</span><span data-lang="es">Guía del asistente de IA</span></a></li>
+            <li><a href="mailto:kronostech.dev@gmail.com"><span data-lang="en">Contact</span><span data-lang="es">Contacto</span></a></li>
+          </ul>
+        </div>
+        <div>
+          <h2><span data-lang="en">Legal</span><span data-lang="es">Legal</span></h2>
+          <ul>
+            <li><a href="../../privacy/"><span data-lang="en">Privacy policy</span><span data-lang="es">Política de privacidad</span></a></li>
+            <li><a href="/lumina-sound-privacy/"><span data-lang="en">Lumina Sound privacy policy</span><span data-lang="es">Privacidad de Lumina Sound</span></a></li>
+            <li><a href="../../lumina-sound/terms/"><span data-lang="en">Lumina Sound terms</span><span data-lang="es">Términos de Lumina Sound</span></a></li>
+            <li><a href="../../weather-app/privacy/"><span data-lang="en">Weather app privacy policy</span><span data-lang="es">Privacidad de Weather app</span></a></li>
+            <li><a href="../../dexpedia/privacy/"><span data-lang="en">Dexpedia privacy policy</span><span data-lang="es">Privacidad de Dexpedia</span></a></li>
+          </ul>
+        </div>
+        <div>
+          <h2><span data-lang="en">Social</span><span data-lang="es">Redes sociales</span></h2>
+          <ul>
+            <li><a href="https://www.youtube.com/@kronostechdev" target="_blank" rel="noopener">YouTube</a></li>
+            <li><a href="https://www.instagram.com/kronostechdev/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.tiktok.com/@kronostechdev" target="_blank" rel="noopener">TikTok</a></li>
+          </ul>
+        </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <a class="mono" href="mailto:kronostech.dev@gmail.com">kronostech.dev@gmail.com</a>
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-set-lang="es" aria-pressed="false">ES</button>
+        </div>
+      </div>
     </div>
   </footer>
-
-  <script src="../../assets/site.js?v=5"></script>
+  <a class="to-top" href="#main"><span class="material-symbols-rounded" aria-hidden="true">arrow_upward</span><span class="sr-only"><span data-lang="en">Back to top</span><span data-lang="es">Volver arriba</span></span></a>
+  <script src="../../assets/site.js?v=6"></script>
 </body>
 </html>
